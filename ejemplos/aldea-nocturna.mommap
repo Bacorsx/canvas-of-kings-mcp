@@ -1,0 +1,6675 @@
+{
+	"info": {
+		"application_name": "Canvas of Kings",
+		"version": "0.1.0.45",
+		"camera_pos_x": 0.0,
+		"camera_pos_z": -7.0,
+		"camera_zoom": 7.0,
+		"camera_rotation": 0.0,
+		"steam_file_id": -1,
+		"map_layers_open": false,
+		"last_uid": 19
+	},
+	"layers": {
+		"last_idx": -1,
+		"map_layers": []
+	},
+	"objects": [
+		{
+			"filename": "res://Source/World/WorldObjects/woBuildings/woHuts/wo_hut_cottage_a.tscn",
+			"position_x": 9.3,
+			"position_y": 0.0,
+			"position_z": -8.4,
+			"rotation_y": -90.0,
+			"object_type": 23,
+			"custom_layer_chimney_1": -1,
+			"custom_chimney_1_pos_x": 0.0,
+			"custom_chimney_1_pos_z": 0.0,
+			"custom_chimney_1_rot": 0.0,
+			"custom_layer_grass_1": -1,
+			"custom_layer_grass_2": -1,
+			"custom_grass_1_pos_x": 0.0,
+			"custom_grass_1_pos_z": 0.0,
+			"custom_grass_1_rot": 0.0,
+			"custom_grass_2_pos_x": 0.0,
+			"custom_grass_2_pos_z": 0.0,
+			"custom_grass_2_rot": 0.0,
+			"custom_on_1": -1,
+			"custom_on_2": -1,
+			"custom_on_3": -1,
+			"custom_on_4": -1,
+			"custom_layer_chimney_2": -1
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woBuildings/woHuts/wo_hut_tiles_a.tscn",
+			"position_x": 14.4,
+			"position_y": 0.0,
+			"position_z": -8.2,
+			"object_type": 148,
+			"custom_layer_chimney_1": -1,
+			"custom_chimney_1_pos_x": 0.0,
+			"custom_chimney_1_pos_z": 0.0,
+			"custom_chimney_1_rot": 0.0,
+			"custom_layer_grass_1": -1,
+			"custom_layer_grass_2": -1,
+			"custom_grass_1_pos_x": 0.0,
+			"custom_grass_1_pos_z": 0.0,
+			"custom_grass_1_rot": 0.0,
+			"custom_grass_2_pos_x": 0.0,
+			"custom_grass_2_pos_z": 0.0,
+			"custom_grass_2_rot": 0.0,
+			"custom_on_1": -1,
+			"custom_on_2": -1,
+			"custom_on_3": -1,
+			"custom_on_4": -1,
+			"custom_layer_chimney_2": -1
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woBuildings/woHuts/wo_hut_wooden_b.tscn",
+			"position_x": 17.4,
+			"position_y": 0.0,
+			"position_z": 5.4,
+			"rotation_y": -20.0,
+			"object_type": 147,
+			"custom_layer_chimney_1": -1,
+			"custom_chimney_1_pos_x": 0.0,
+			"custom_chimney_1_pos_z": 0.0,
+			"custom_chimney_1_rot": 0.0,
+			"custom_layer_grass_1": -1,
+			"custom_layer_grass_2": -1,
+			"custom_grass_1_pos_x": 0.0,
+			"custom_grass_1_pos_z": 0.0,
+			"custom_grass_1_rot": 0.0,
+			"custom_grass_2_pos_x": 0.0,
+			"custom_grass_2_pos_z": 0.0,
+			"custom_grass_2_rot": 0.0,
+			"custom_on_1": -1,
+			"custom_on_2": -1,
+			"custom_on_3": -1,
+			"custom_on_4": -1,
+			"custom_layer_chimney_2": -1
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woBuildings/wo_well_a.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 2.3,
+			"object_type": 13
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woUnits/wo_horse_cart_a.tscn",
+			"position_x": 9.4,
+			"position_y": 0.0,
+			"position_z": 2.1,
+			"rotation_y": -95.0,
+			"object_type": 25,
+			"custom_layer_cart": -1,
+			"custom_layer_head": -1,
+			"custom_layer_cargo": -1
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_campfire_a.tscn",
+			"position_x": -3.0,
+			"position_y": 0.0,
+			"position_z": 9.8,
+			"object_type": 12
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woBuildings/wo_tent_a.tscn",
+			"position_x": -5.2,
+			"position_y": 0.0,
+			"position_z": 10.8,
+			"rotation_y": -35.0,
+			"object_type": 18
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woBuildings/wo_tent_b.tscn",
+			"position_x": -0.8,
+			"position_y": 0.0,
+			"position_z": 11.0,
+			"rotation_y": 35.0,
+			"object_type": 18
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tool_axe_on_wood_a.tscn",
+			"position_x": -3.0,
+			"position_y": 0.0,
+			"position_z": 11.1,
+			"object_type": 6
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": -2.0,
+			"position_y": 0.0,
+			"position_z": -7.0,
+			"scale_x": 5.19,
+			"scale_y": 5.19,
+			"scale_z": 5.19,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": -2.0,
+			"position_y": 0.0,
+			"position_z": -7.0,
+			"scale_x": 2.33,
+			"scale_y": 2.33,
+			"scale_z": 2.33,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": 3.0,
+			"position_y": 0.0,
+			"position_z": -7.0,
+			"scale_x": 3.7,
+			"scale_y": 3.7,
+			"scale_z": 3.7,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": 3.0,
+			"position_y": 0.0,
+			"position_z": -7.0,
+			"scale_x": 1.67,
+			"scale_y": 1.67,
+			"scale_z": 1.67,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": 11.5,
+			"position_y": 0.0,
+			"position_z": -3.2,
+			"scale_x": 4.07,
+			"scale_y": 4.07,
+			"scale_z": 4.07,
+			"object_type": 64,
+			"type": 1,
+			"color": "ff8a3aff",
+			"alpha": 0.2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": 11.5,
+			"position_y": 0.0,
+			"position_z": -3.2,
+			"scale_x": 1.83,
+			"scale_y": 1.83,
+			"scale_z": 1.83,
+			"object_type": 64,
+			"type": 1,
+			"color": "ff8a3aff",
+			"alpha": 0.3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": -3.0,
+			"position_y": 0.0,
+			"position_z": 9.8,
+			"scale_x": 5.19,
+			"scale_y": 5.19,
+			"scale_z": 5.19,
+			"object_type": 64,
+			"type": 1,
+			"color": "ff9440ff",
+			"alpha": 0.2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": -3.0,
+			"position_y": 0.0,
+			"position_z": 9.8,
+			"scale_x": 2.33,
+			"scale_y": 2.33,
+			"scale_z": 2.33,
+			"object_type": 64,
+			"type": 1,
+			"color": "ff9440ff",
+			"alpha": 0.3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 2.3,
+			"scale_x": 2.96,
+			"scale_y": 2.96,
+			"scale_z": 2.96,
+			"object_type": 64,
+			"type": 1,
+			"color": "6cc8ffff",
+			"alpha": 0.2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 2.3,
+			"scale_x": 1.33,
+			"scale_y": 1.33,
+			"scale_z": 1.33,
+			"object_type": 64,
+			"type": 1,
+			"color": "6cc8ffff",
+			"alpha": 0.3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": -8.4,
+			"position_y": 0.0,
+			"position_z": 1.2,
+			"scale_x": 1.78,
+			"scale_y": 1.78,
+			"scale_z": 1.78,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": -8.4,
+			"position_y": 0.0,
+			"position_z": 1.2,
+			"scale_x": 0.8,
+			"scale_y": 0.8,
+			"scale_z": 0.8,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": -8.4,
+			"position_y": 0.0,
+			"position_z": 2.8,
+			"scale_x": 1.78,
+			"scale_y": 1.78,
+			"scale_z": 1.78,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": -8.4,
+			"position_y": 0.0,
+			"position_z": 2.8,
+			"scale_x": 0.8,
+			"scale_y": 0.8,
+			"scale_z": 0.8,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": -14.4,
+			"position_y": 0.0,
+			"position_z": 1.7,
+			"scale_x": 1.78,
+			"scale_y": 1.78,
+			"scale_z": 1.78,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": -14.4,
+			"position_y": 0.0,
+			"position_z": 1.7,
+			"scale_x": 0.8,
+			"scale_y": 0.8,
+			"scale_z": 0.8,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": -14.4,
+			"position_y": 0.0,
+			"position_z": 3.3,
+			"scale_x": 1.78,
+			"scale_y": 1.78,
+			"scale_z": 1.78,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": -14.4,
+			"position_y": 0.0,
+			"position_z": 3.3,
+			"scale_x": 0.8,
+			"scale_y": 0.8,
+			"scale_z": 0.8,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": 18.0,
+			"position_y": 0.0,
+			"position_z": -1.0,
+			"scale_x": 1.78,
+			"scale_y": 1.78,
+			"scale_z": 1.78,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": 18.0,
+			"position_y": 0.0,
+			"position_z": -1.0,
+			"scale_x": 0.8,
+			"scale_y": 0.8,
+			"scale_z": 0.8,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": -6.5,
+			"position_y": 0.0,
+			"position_z": -11.0,
+			"scale_x": 1.78,
+			"scale_y": 1.78,
+			"scale_z": 1.78,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": -6.5,
+			"position_y": 0.0,
+			"position_z": -11.0,
+			"scale_x": 0.8,
+			"scale_y": 0.8,
+			"scale_z": 0.8,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": 18.0,
+			"position_y": 0.0,
+			"position_z": -11.0,
+			"scale_x": 1.78,
+			"scale_y": 1.78,
+			"scale_z": 1.78,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_glow_light_a.tscn",
+			"position_x": 18.0,
+			"position_y": 0.0,
+			"position_z": -11.0,
+			"scale_x": 0.8,
+			"scale_y": 0.8,
+			"scale_z": 0.8,
+			"object_type": 64,
+			"type": 1,
+			"color": "ffb45aff",
+			"alpha": 0.3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_smoke_a.tscn",
+			"position_x": -3.0,
+			"position_y": 0.0,
+			"position_z": 9.8,
+			"object_type": 109
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ab.tscn",
+			"position_x": -7.84,
+			"position_y": 0.0,
+			"position_z": -9.67,
+			"rotation_y": -101.84,
+			"scale_x": 1.18,
+			"scale_y": 1.18,
+			"scale_z": 1.18,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_stone_b.tscn",
+			"position_x": -11.0,
+			"position_y": 0.0,
+			"position_z": -11.8,
+			"rotation_y": -120.36,
+			"scale_x": 0.83,
+			"scale_y": 0.83,
+			"scale_z": 0.83,
+			"object_type": 5
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_c.tscn",
+			"position_x": -9.2,
+			"position_y": 0.0,
+			"position_z": -6.63,
+			"rotation_y": -26.97,
+			"scale_x": 1.13,
+			"scale_y": 1.13,
+			"scale_z": 1.13,
+			"object_type": 4
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_b.tscn",
+			"position_x": -8.7,
+			"position_y": 0.0,
+			"position_z": -5.06,
+			"rotation_y": -163.06,
+			"scale_x": 1.05,
+			"scale_y": 1.05,
+			"scale_z": 1.05,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_a.tscn",
+			"position_x": -10.1,
+			"position_y": 0.0,
+			"position_z": -8.33,
+			"rotation_y": -311.46,
+			"scale_x": 0.97,
+			"scale_y": 0.97,
+			"scale_z": 0.97,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_stone_b.tscn",
+			"position_x": -7.59,
+			"position_y": 0.0,
+			"position_z": -8.49,
+			"rotation_y": -278.96,
+			"scale_x": 1.12,
+			"scale_y": 1.12,
+			"scale_z": 1.12,
+			"object_type": 5
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_stone_b.tscn",
+			"position_x": -9.63,
+			"position_y": 0.0,
+			"position_z": -9.59,
+			"rotation_y": -124.51,
+			"scale_x": 0.99,
+			"scale_y": 0.99,
+			"scale_z": 0.99,
+			"object_type": 5
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_a.tscn",
+			"position_x": -9.95,
+			"position_y": 0.0,
+			"position_z": -12.41,
+			"rotation_y": -212.89,
+			"scale_x": 0.97,
+			"scale_y": 0.97,
+			"scale_z": 0.97,
+			"object_type": 4
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ab.tscn",
+			"position_x": -8.56,
+			"position_y": 0.0,
+			"position_z": -11.69,
+			"rotation_y": -170.43,
+			"scale_x": 1.03,
+			"scale_y": 1.03,
+			"scale_z": 1.03,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_a.tscn",
+			"position_x": -7.7,
+			"position_y": 0.0,
+			"position_z": -12.46,
+			"rotation_y": -269.5,
+			"scale_x": 0.86,
+			"scale_y": 0.86,
+			"scale_z": 0.86,
+			"object_type": 4
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_c.tscn",
+			"position_x": -8.9,
+			"position_y": 0.0,
+			"position_z": -7.78,
+			"rotation_y": -335.15,
+			"scale_x": 1.04,
+			"scale_y": 1.04,
+			"scale_z": 1.04,
+			"object_type": 4
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_b.tscn",
+			"position_x": -7.6,
+			"position_y": 0.0,
+			"position_z": -7.28,
+			"rotation_y": -131.09,
+			"scale_x": 1.08,
+			"scale_y": 1.08,
+			"scale_z": 1.08,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ab.tscn",
+			"position_x": -7.7,
+			"position_y": 0.0,
+			"position_z": -5.93,
+			"rotation_y": -120.66,
+			"scale_x": 1.02,
+			"scale_y": 1.02,
+			"scale_z": 1.02,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_stone_b.tscn",
+			"position_x": -10.02,
+			"position_y": 0.0,
+			"position_z": -5.86,
+			"rotation_y": -170.55,
+			"scale_x": 1.06,
+			"scale_y": 1.06,
+			"scale_z": 1.06,
+			"object_type": 5
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_b.tscn",
+			"position_x": 3.19,
+			"position_y": 0.0,
+			"position_z": 11.68,
+			"rotation_y": -239.01,
+			"scale_x": 1.1,
+			"scale_y": 1.1,
+			"scale_z": 1.1,
+			"object_type": 4
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ab.tscn",
+			"position_x": 6.34,
+			"position_y": 0.0,
+			"position_z": 10.79,
+			"rotation_y": -277.1,
+			"scale_x": 1.01,
+			"scale_y": 1.01,
+			"scale_z": 1.01,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_b.tscn",
+			"position_x": 2.79,
+			"position_y": 0.0,
+			"position_z": 10.48,
+			"rotation_y": -123.74,
+			"scale_x": 1.09,
+			"scale_y": 1.09,
+			"scale_z": 1.09,
+			"object_type": 4
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_c.tscn",
+			"position_x": 5.85,
+			"position_y": 0.0,
+			"position_z": 9.02,
+			"rotation_y": -256.71,
+			"scale_x": 1.16,
+			"scale_y": 1.16,
+			"scale_z": 1.16,
+			"object_type": 2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_c.tscn",
+			"position_x": 5.21,
+			"position_y": 0.0,
+			"position_z": 11.94,
+			"rotation_y": -66.48,
+			"scale_x": 0.95,
+			"scale_y": 0.95,
+			"scale_z": 0.95,
+			"object_type": 2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ab.tscn",
+			"position_x": 7.19,
+			"position_y": 0.0,
+			"position_z": 9.5,
+			"rotation_y": -113.43,
+			"scale_x": 1.07,
+			"scale_y": 1.07,
+			"scale_z": 1.07,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_c.tscn",
+			"position_x": 7.24,
+			"position_y": 0.0,
+			"position_z": 8.04,
+			"rotation_y": -6.97,
+			"scale_x": 1.08,
+			"scale_y": 1.08,
+			"scale_z": 1.08,
+			"object_type": 2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_c.tscn",
+			"position_x": 4.96,
+			"position_y": 0.0,
+			"position_z": 7.41,
+			"rotation_y": -218.35,
+			"scale_x": 1.2,
+			"scale_y": 1.2,
+			"scale_z": 1.2,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_b.tscn",
+			"position_x": 5.2,
+			"position_y": 0.0,
+			"position_z": 10.61,
+			"rotation_y": -330.43,
+			"scale_x": 0.94,
+			"scale_y": 0.94,
+			"scale_z": 0.94,
+			"object_type": 2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_b.tscn",
+			"position_x": 7.85,
+			"position_y": 0.0,
+			"position_z": 11.04,
+			"rotation_y": -174.06,
+			"scale_x": 0.92,
+			"scale_y": 0.92,
+			"scale_z": 0.92,
+			"object_type": 2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ab.tscn",
+			"position_x": 3.15,
+			"position_y": 0.0,
+			"position_z": 7.61,
+			"rotation_y": -193.02,
+			"scale_x": 0.91,
+			"scale_y": 0.91,
+			"scale_z": 0.91,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_c.tscn",
+			"position_x": 4.16,
+			"position_y": 0.0,
+			"position_z": 8.9,
+			"rotation_y": -316.28,
+			"scale_x": 1.05,
+			"scale_y": 1.05,
+			"scale_z": 1.05,
+			"object_type": 2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_c.tscn",
+			"position_x": 2.04,
+			"position_y": 0.0,
+			"position_z": 12.19,
+			"rotation_y": -180.68,
+			"scale_x": 0.92,
+			"scale_y": 0.92,
+			"scale_z": 0.92,
+			"object_type": 2
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_c.tscn",
+			"position_x": 7.26,
+			"position_y": 0.0,
+			"position_z": 12.04,
+			"rotation_y": -234.98,
+			"scale_x": 0.93,
+			"scale_y": 0.93,
+			"scale_z": 0.93,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_c.tscn",
+			"position_x": 2.62,
+			"position_y": 0.0,
+			"position_z": 8.78,
+			"rotation_y": -336.65,
+			"scale_x": 0.86,
+			"scale_y": 0.86,
+			"scale_z": 0.86,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_c.tscn",
+			"position_x": 7.95,
+			"position_y": 0.0,
+			"position_z": 7.22,
+			"rotation_y": -143.79,
+			"scale_x": 0.94,
+			"scale_y": 0.94,
+			"scale_z": 0.94,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ab.tscn",
+			"position_x": 4.19,
+			"position_y": 0.0,
+			"position_z": 10.53,
+			"rotation_y": -24.25,
+			"scale_x": 1.09,
+			"scale_y": 1.09,
+			"scale_z": 1.09,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_b.tscn",
+			"position_x": 7.95,
+			"position_y": 0.0,
+			"position_z": 8.81,
+			"rotation_y": -192.52,
+			"scale_x": 1.02,
+			"scale_y": 1.02,
+			"scale_z": 1.02,
+			"object_type": 4
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_a.tscn",
+			"position_x": -18.13,
+			"position_y": 0.0,
+			"position_z": -6.43,
+			"rotation_y": -81.58,
+			"scale_x": 0.88,
+			"scale_y": 0.88,
+			"scale_z": 0.88,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_stone_a.tscn",
+			"position_x": -15.48,
+			"position_y": 0.0,
+			"position_z": -2.2,
+			"rotation_y": -97.11,
+			"scale_x": 0.86,
+			"scale_y": 0.86,
+			"scale_z": 0.86,
+			"object_type": 5
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_stone_a.tscn",
+			"position_x": -19.8,
+			"position_y": 0.0,
+			"position_z": -0.04,
+			"rotation_y": -130.5,
+			"scale_x": 1.19,
+			"scale_y": 1.19,
+			"scale_z": 1.19,
+			"object_type": 5
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_d.tscn",
+			"position_x": -17.88,
+			"position_y": 0.0,
+			"position_z": -3.14,
+			"rotation_y": -172.72,
+			"scale_x": 1.19,
+			"scale_y": 1.19,
+			"scale_z": 1.19,
+			"object_type": 4
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ac.tscn",
+			"position_x": -16.55,
+			"position_y": 0.0,
+			"position_z": -1.01,
+			"rotation_y": -292.89,
+			"scale_x": 0.98,
+			"scale_y": 0.98,
+			"scale_z": 0.98,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_a.tscn",
+			"position_x": -18.02,
+			"position_y": 0.0,
+			"position_z": -0.31,
+			"rotation_y": -83.87,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_stone_a.tscn",
+			"position_x": -18.23,
+			"position_y": 0.0,
+			"position_z": -4.77,
+			"rotation_y": -204.85,
+			"scale_x": 0.95,
+			"scale_y": 0.95,
+			"scale_z": 0.95,
+			"object_type": 5
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ac.tscn",
+			"position_x": -16.27,
+			"position_y": 0.0,
+			"position_z": -3.17,
+			"rotation_y": -18.79,
+			"scale_x": 0.81,
+			"scale_y": 0.81,
+			"scale_z": 0.81,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ac.tscn",
+			"position_x": -15.41,
+			"position_y": 0.0,
+			"position_z": -4.2,
+			"rotation_y": -150.89,
+			"scale_x": 0.8,
+			"scale_y": 0.8,
+			"scale_z": 0.8,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_stone_a.tscn",
+			"position_x": -19.54,
+			"position_y": 0.0,
+			"position_z": -1.44,
+			"rotation_y": -190.97,
+			"scale_x": 1.14,
+			"scale_y": 1.14,
+			"scale_z": 1.14,
+			"object_type": 5
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_a.tscn",
+			"position_x": -19.71,
+			"position_y": 0.0,
+			"position_z": -2.98,
+			"rotation_y": -197.5,
+			"scale_x": 1.06,
+			"scale_y": 1.06,
+			"scale_z": 1.06,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ac.tscn",
+			"position_x": -19.56,
+			"position_y": 0.0,
+			"position_z": -5.09,
+			"rotation_y": -245.6,
+			"scale_x": 1.08,
+			"scale_y": 1.08,
+			"scale_z": 1.08,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_a.tscn",
+			"position_x": -16.8,
+			"position_y": 0.0,
+			"position_z": -4.73,
+			"rotation_y": -30.91,
+			"scale_x": 1.11,
+			"scale_y": 1.11,
+			"scale_z": 1.11,
+			"object_type": 3
+		},
+		{
+			"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_d.tscn",
+			"position_x": -15.98,
+			"position_y": 0.0,
+			"position_z": -6.05,
+			"rotation_y": -235.55,
+			"scale_x": 0.94,
+			"scale_y": 0.94,
+			"scale_z": 0.94,
+			"object_type": 4
+		}
+	],
+	"paths": [
+		{
+			"filename": "res://Source/World/Plots/Plateaus/papl_plateau_plateau.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 0.0,
+			"path_type": 68,
+			"main_points": [
+				{
+					"x": -6.5,
+					"z": -3.6
+				},
+				{
+					"x": -1.0,
+					"z": -4.1
+				},
+				{
+					"x": 6.0,
+					"z": -3.7
+				},
+				{
+					"x": 7.6,
+					"z": 0.0
+				},
+				{
+					"x": 7.0,
+					"z": 4.6
+				},
+				{
+					"x": 3.0,
+					"z": 6.6
+				},
+				{
+					"x": -3.0,
+					"z": 6.4
+				},
+				{
+					"x": -7.0,
+					"z": 4.6
+				},
+				{
+					"x": -7.6,
+					"z": 0.0
+				},
+				{
+					"x": -6.5,
+					"z": -3.6
+				}
+			],
+			"in_out_handles": [],
+			"points_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -6.5,
+					"position_y": 0.0,
+					"position_z": -3.6,
+					"object_type": 1,
+					"assigned_path_point_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -1.0,
+					"position_y": 0.0,
+					"position_z": -4.1,
+					"object_type": 1,
+					"assigned_path_point_idx": 1
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 6.0,
+					"position_y": 0.0,
+					"position_z": -3.7,
+					"object_type": 1,
+					"assigned_path_point_idx": 2
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 7.6,
+					"position_y": 0.0,
+					"position_z": 0.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 3
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 7.0,
+					"position_y": 0.0,
+					"position_z": 4.6,
+					"object_type": 1,
+					"assigned_path_point_idx": 4
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 3.0,
+					"position_y": 0.0,
+					"position_z": 6.6,
+					"object_type": 1,
+					"assigned_path_point_idx": 5
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -3.0,
+					"position_y": 0.0,
+					"position_z": 6.4,
+					"object_type": 1,
+					"assigned_path_point_idx": 6
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -7.0,
+					"position_y": 0.0,
+					"position_z": 4.6,
+					"object_type": 1,
+					"assigned_path_point_idx": 7
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -7.6,
+					"position_y": 0.0,
+					"position_z": 0.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 8
+				}
+			],
+			"lines_objects": [
+				{
+					"objects": []
+				},
+				{
+					"objects": []
+				},
+				{
+					"objects": []
+				},
+				{
+					"objects": []
+				},
+				{
+					"objects": []
+				},
+				{
+					"objects": []
+				},
+				{
+					"objects": []
+				},
+				{
+					"objects": []
+				},
+				{
+					"objects": []
+				}
+			],
+			"lines_custom_objects": [],
+			"lines_leaned_points": [],
+			"lines_custom_scales": [
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"is_closed": true,
+			"click_and_placing_wo": {
+				"filename": "res://Source/World/WorldObjects/wo_placeholder_area.tscn",
+				"position_x": -0.02,
+				"position_y": 0.0,
+				"position_z": 1.11,
+				"object_type": 113,
+				"uid": 0,
+				"assigned_path_area_idx": 33,
+				"snap_to_grid_position_offset_x": -0.025,
+				"snap_to_grid_position_offset_y": 0.113
+			},
+			"area_objects": [],
+			"custom_gradient": 0.5,
+			"texture_type": 2,
+			"edge_texture_type": 0
+		},
+		{
+			"filename": "res://Source/World/Paths/PathsWater/paw_river_deep.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 0.0,
+			"path_type": 36,
+			"main_points": [
+				{
+					"x": -21.0,
+					"z": -10.0
+				},
+				{
+					"x": -14.0,
+					"z": -8.0
+				},
+				{
+					"x": -11.0,
+					"z": -1.0
+				},
+				{
+					"x": -12.0,
+					"z": 6.0
+				},
+				{
+					"x": -9.0,
+					"z": 14.0
+				}
+			],
+			"in_out_handles": [
+				{
+					"point_idx": 0,
+					"in_x": -2.31,
+					"in_z": -0.66,
+					"out_x": 2.31,
+					"out_z": 0.66
+				},
+				{
+					"point_idx": 1,
+					"in_x": -1.79,
+					"in_z": -1.61,
+					"out_x": 1.79,
+					"out_z": 1.61
+				},
+				{
+					"point_idx": 2,
+					"in_x": -0.33,
+					"in_z": -2.31,
+					"out_x": 0.33,
+					"out_z": 2.31
+				},
+				{
+					"point_idx": 3,
+					"in_x": -0.31,
+					"in_z": -2.31,
+					"out_x": 0.31,
+					"out_z": 2.31
+				},
+				{
+					"point_idx": 4,
+					"in_x": -0.99,
+					"in_z": -2.64,
+					"out_x": 0.99,
+					"out_z": 2.64
+				}
+			],
+			"points_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -21.0,
+					"position_y": 0.0,
+					"position_z": -10.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 0,
+					"scale_custom_x": 3.5
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -14.0,
+					"position_y": 0.0,
+					"position_z": -8.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 1,
+					"scale_custom_x": 3.5
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -11.0,
+					"position_y": 0.0,
+					"position_z": -1.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 2,
+					"scale_custom_x": 3.5
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -12.0,
+					"position_y": 0.0,
+					"position_z": 6.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 3,
+					"scale_custom_x": 3.5
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -9.0,
+					"position_y": 0.0,
+					"position_z": 14.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 4,
+					"scale_custom_x": 3.5
+				}
+			],
+			"lines_objects": [
+				{
+					"objects": []
+				},
+				{
+					"objects": []
+				},
+				{
+					"objects": []
+				},
+				{
+					"objects": []
+				}
+			],
+			"lines_custom_objects": [],
+			"lines_leaned_points": [],
+			"lines_custom_scales": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"click_and_placing_wo": {
+				"filename": "res://Source/World/WorldObjects/wo_placeholder_area.tscn",
+				"position_x": -15.0,
+				"position_y": 0.0,
+				"position_z": 2.0,
+				"object_type": 113,
+				"uid": 1,
+				"assigned_path_area_idx": 33
+			},
+			"lines_border_points": [
+				{
+					"points_left": [
+						{
+							"x": -20.52,
+							"z": -11.68
+						},
+						{
+							"x": -12.82,
+							"z": -9.29
+						}
+					],
+					"points_right": [
+						{
+							"x": -21.48,
+							"z": -8.32
+						},
+						{
+							"x": -15.18,
+							"z": -6.71
+						}
+					]
+				},
+				{
+					"points_left": [
+						{
+							"x": -12.82,
+							"z": -9.29
+						},
+						{
+							"x": -11.72,
+							"z": -7.93
+						},
+						{
+							"x": -11.06,
+							"z": -6.69
+						},
+						{
+							"x": -10.4,
+							"z": -5.09
+						},
+						{
+							"x": -9.65,
+							"z": -2.77
+						},
+						{
+							"x": -9.27,
+							"z": -1.23
+						}
+					],
+					"points_right": [
+						{
+							"x": -15.18,
+							"z": -6.71
+						},
+						{
+							"x": -14.23,
+							"z": -5.21
+						},
+						{
+							"x": -13.68,
+							"z": -3.88
+						},
+						{
+							"x": -13.02,
+							"z": -1.83
+						},
+						{
+							"x": -12.73,
+							"z": -0.77
+						}
+					]
+				},
+				{
+					"points_left": [
+						{
+							"x": -9.27,
+							"z": -1.23
+						},
+						{
+							"x": -9.25,
+							"z": 0.93
+						},
+						{
+							"x": -9.49,
+							"z": 2.81
+						},
+						{
+							"x": -10.1,
+							"z": 5.66
+						},
+						{
+							"x": -10.26,
+							"z": 5.77
+						}
+					],
+					"points_right": [
+						{
+							"x": -12.73,
+							"z": -0.77
+						},
+						{
+							"x": -12.73,
+							"z": 0.64
+						},
+						{
+							"x": -12.94,
+							"z": 2.23
+						},
+						{
+							"x": -13.49,
+							"z": 4.8
+						},
+						{
+							"x": -13.74,
+							"z": 6.23
+						}
+					]
+				},
+				{
+					"points_left": [
+						{
+							"x": -10.26,
+							"z": 5.77
+						},
+						{
+							"x": -9.75,
+							"z": 7.66
+						},
+						{
+							"x": -8.51,
+							"z": 10.81
+						},
+						{
+							"x": -7.41,
+							"z": 13.26
+						}
+					],
+					"points_right": [
+						{
+							"x": -13.74,
+							"z": 6.23
+						},
+						{
+							"x": -13.06,
+							"z": 8.8
+						},
+						{
+							"x": -11.73,
+							"z": 12.18
+						},
+						{
+							"x": -10.59,
+							"z": 14.74
+						}
+					]
+				}
+			]
+		},
+		{
+			"filename": "res://Source/World/Paths/pa_road.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 0.0,
+			"path_type": 19,
+			"main_points": [
+				{
+					"x": -8.5,
+					"z": 2.0
+				},
+				{
+					"x": -6.0,
+					"z": 1.6
+				}
+			],
+			"in_out_handles": [
+				{
+					"point_idx": 0,
+					"in_x": -0.83,
+					"in_z": 0.13,
+					"out_x": 0.83,
+					"out_z": -0.13
+				},
+				{
+					"point_idx": 1,
+					"in_x": -0.83,
+					"in_z": 0.13,
+					"out_x": 0.83,
+					"out_z": -0.13
+				}
+			],
+			"points_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -8.5,
+					"position_y": 0.0,
+					"position_z": 2.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 0,
+					"scale_custom_x": 1.6
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -6.0,
+					"position_y": 0.0,
+					"position_z": 1.6,
+					"object_type": 1,
+					"assigned_path_point_idx": 1,
+					"scale_custom_x": 1.6
+				}
+			],
+			"lines_objects": [
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/wo_road_c.tscn",
+							"position_x": -7.25,
+							"position_y": 0.0,
+							"position_z": 1.8,
+							"rotation_y": 9.09,
+							"scale_x": 2.53,
+							"scale_z": 1.6,
+							"object_type": 43,
+							"assigned_path_line_idx": 0,
+							"custom_data_g_size": 2.53,
+							"custom_width": 1.6,
+							"custom_size": 2.53,
+							"custom_flip_tex": false
+						}
+					]
+				}
+			],
+			"lines_custom_objects": [],
+			"lines_leaned_points": [],
+			"lines_custom_scales": [
+				1.0
+			],
+			"click_and_placing_wo": {
+				"filename": "res://Source/World/WorldObjects/wo_placeholder_area.tscn",
+				"position_x": -7.25,
+				"position_y": 0.0,
+				"position_z": 1.8,
+				"object_type": 113,
+				"uid": 2,
+				"assigned_path_area_idx": 33,
+				"snap_to_grid_position_offset_x": -0.25,
+				"snap_to_grid_position_offset_y": -0.2
+			},
+			"width": 1.6,
+			"c_o_type": 23
+		},
+		{
+			"filename": "res://Source/World/Paths/pa_road.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 0.0,
+			"path_type": 19,
+			"main_points": [
+				{
+					"x": 6.5,
+					"z": 1.5
+				},
+				{
+					"x": 12.0,
+					"z": 2.4
+				},
+				{
+					"x": 21.0,
+					"z": 2.0
+				}
+			],
+			"in_out_handles": [
+				{
+					"point_idx": 0,
+					"in_x": -1.82,
+					"in_z": -0.3,
+					"out_x": 1.82,
+					"out_z": 0.3
+				},
+				{
+					"point_idx": 1,
+					"in_x": -1.84,
+					"in_z": -0.06,
+					"out_x": 1.84,
+					"out_z": 0.06
+				},
+				{
+					"point_idx": 2,
+					"in_x": -2.97,
+					"in_z": 0.13,
+					"out_x": 2.97,
+					"out_z": -0.13
+				}
+			],
+			"points_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 6.5,
+					"position_y": 0.0,
+					"position_z": 1.5,
+					"object_type": 1,
+					"assigned_path_point_idx": 0,
+					"scale_custom_x": 1.6
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 12.0,
+					"position_y": 0.0,
+					"position_z": 2.4,
+					"object_type": 1,
+					"assigned_path_point_idx": 1,
+					"scale_custom_x": 1.6
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 21.0,
+					"position_y": 0.0,
+					"position_z": 2.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 2,
+					"scale_custom_x": 1.6
+				}
+			],
+			"lines_objects": [
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/wo_road_c.tscn",
+							"position_x": 9.25,
+							"position_y": 0.0,
+							"position_z": 1.95,
+							"rotation_y": -9.29,
+							"scale_x": 5.57,
+							"scale_z": 1.6,
+							"object_type": 43,
+							"assigned_path_line_idx": 0,
+							"custom_data_g_size": 5.57,
+							"custom_width": 1.6,
+							"custom_size": 5.57,
+							"custom_flip_tex": false
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/wo_road_c.tscn",
+							"position_x": 13.15,
+							"position_y": 0.0,
+							"position_z": 2.38,
+							"rotation_y": 0.95,
+							"scale_x": 2.3,
+							"scale_z": 1.6,
+							"object_type": 43,
+							"assigned_path_line_idx": 1,
+							"custom_data_g_size": 2.3,
+							"custom_width": 1.6,
+							"custom_size": 2.3,
+							"custom_angle_start": 0.03
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/wo_road_c.tscn",
+							"position_x": 17.65,
+							"position_y": 0.0,
+							"position_z": 2.18,
+							"rotation_y": 3.09,
+							"scale_x": 6.71,
+							"scale_z": 1.6,
+							"object_type": 43,
+							"assigned_path_line_idx": 1,
+							"custom_data_g_size": 6.71,
+							"custom_width": 1.6,
+							"custom_size": 6.71,
+							"custom_flip_tex": false,
+							"custom_angle_end": -0.03
+						}
+					]
+				}
+			],
+			"lines_custom_objects": [],
+			"lines_leaned_points": [],
+			"lines_custom_scales": [
+				1.0,
+				1.0
+			],
+			"click_and_placing_wo": {
+				"filename": "res://Source/World/WorldObjects/wo_placeholder_area.tscn",
+				"position_x": 13.75,
+				"position_y": 0.0,
+				"position_z": 1.95,
+				"object_type": 113,
+				"uid": 3,
+				"assigned_path_area_idx": 33,
+				"snap_to_grid_position_offset_x": 0.25,
+				"snap_to_grid_position_offset_y": -0.05
+			},
+			"width": 1.6,
+			"c_o_type": 23
+		},
+		{
+			"filename": "res://Source/World/Paths/pa_road.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 0.0,
+			"path_type": 19,
+			"main_points": [
+				{
+					"x": -21.0,
+					"z": 4.0
+				},
+				{
+					"x": -17.0,
+					"z": 3.0
+				},
+				{
+					"x": -14.2,
+					"z": 2.5
+				}
+			],
+			"in_out_handles": [
+				{
+					"point_idx": 0,
+					"in_x": -1.32,
+					"in_z": 0.33,
+					"out_x": 1.32,
+					"out_z": -0.33
+				},
+				{
+					"point_idx": 1,
+					"in_x": -0.92,
+					"in_z": 0.2,
+					"out_x": 0.92,
+					"out_z": -0.2
+				},
+				{
+					"point_idx": 2,
+					"in_x": -0.92,
+					"in_z": 0.17,
+					"out_x": 0.92,
+					"out_z": -0.17
+				}
+			],
+			"points_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -21.0,
+					"position_y": 0.0,
+					"position_z": 4.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 0,
+					"scale_custom_x": 1.6
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -17.0,
+					"position_y": 0.0,
+					"position_z": 3.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 1,
+					"scale_custom_x": 1.6
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -14.2,
+					"position_y": 0.0,
+					"position_z": 2.5,
+					"object_type": 1,
+					"assigned_path_point_idx": 2,
+					"scale_custom_x": 1.6
+				}
+			],
+			"lines_objects": [
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/wo_road_c.tscn",
+							"position_x": -19.0,
+							"position_y": 0.0,
+							"position_z": 3.5,
+							"rotation_y": 14.04,
+							"scale_x": 4.12,
+							"scale_z": 1.6,
+							"object_type": 43,
+							"assigned_path_line_idx": 0,
+							"custom_data_g_size": 4.12,
+							"custom_width": 1.6,
+							"custom_size": 4.12
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/wo_road_c.tscn",
+							"position_x": -15.6,
+							"position_y": 0.0,
+							"position_z": 2.75,
+							"rotation_y": 10.12,
+							"scale_x": 2.84,
+							"scale_z": 1.6,
+							"object_type": 43,
+							"assigned_path_line_idx": 1,
+							"custom_data_g_size": 2.84,
+							"custom_width": 1.6,
+							"custom_size": 2.84,
+							"custom_flip_tex": false
+						}
+					]
+				}
+			],
+			"lines_custom_objects": [],
+			"lines_leaned_points": [],
+			"lines_custom_scales": [
+				1.0,
+				1.0
+			],
+			"click_and_placing_wo": {
+				"filename": "res://Source/World/WorldObjects/wo_placeholder_area.tscn",
+				"position_x": -17.6,
+				"position_y": 0.0,
+				"position_z": 3.25,
+				"object_type": 113,
+				"uid": 4,
+				"assigned_path_area_idx": 33,
+				"snap_to_grid_position_offset_x": -0.1,
+				"snap_to_grid_position_offset_y": -0.25
+			},
+			"width": 1.6,
+			"c_o_type": 23
+		},
+		{
+			"filename": "res://Source/World/Paths/pa_bridge_1.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 0.0,
+			"path_type": 34,
+			"main_points": [
+				{
+					"x": -14.4,
+					"z": 2.5
+				},
+				{
+					"x": -8.4,
+					"z": 2.0
+				}
+			],
+			"in_out_handles": [],
+			"points_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/woPathObjects/wo_bridge_pillar_a.tscn",
+					"position_x": -14.4,
+					"position_y": 0.0,
+					"position_z": 2.5,
+					"rotation_y": 4.76,
+					"object_type": 77,
+					"assigned_path_point_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woPathObjects/wo_bridge_pillar_a.tscn",
+					"position_x": -8.4,
+					"position_y": 0.0,
+					"position_z": 2.0,
+					"rotation_y": -175.24,
+					"object_type": 77,
+					"assigned_path_point_idx": 1
+				}
+			],
+			"lines_objects": [
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/wo_bridge_a.tscn",
+							"position_x": -11.4,
+							"position_y": 0.0,
+							"position_z": 2.25,
+							"rotation_y": 4.76,
+							"scale_x": 6.07,
+							"object_type": 75,
+							"assigned_path_line_idx": 0,
+							"custom_data_g_size": 6.07079725265503
+						}
+					]
+				}
+			],
+			"lines_custom_objects": [
+				{
+					"line_idx": 0,
+					"sites": [
+						0
+					],
+					"site_0_objects": [],
+					"site_1_objects": []
+				}
+			],
+			"lines_leaned_points": [],
+			"lines_custom_scales": [
+				1.0
+			],
+			"click_and_placing_wo": {
+				"filename": "res://Source/World/WorldObjects/wo_placeholder_area.tscn",
+				"position_x": -11.4,
+				"position_y": 0.0,
+				"position_z": 2.25,
+				"object_type": 113,
+				"uid": 5,
+				"assigned_path_area_idx": 33,
+				"snap_to_grid_position_offset_x": 0.1,
+				"snap_to_grid_position_offset_y": -0.25
+			}
+		},
+		{
+			"filename": "res://Source/World/Plots/Rooms/papr_barroom.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 0.0,
+			"path_type": 60,
+			"main_points": [
+				{
+					"x": 1.0,
+					"z": -4.7
+				},
+				{
+					"x": -5.0,
+					"z": -4.7
+				},
+				{
+					"x": -5.0,
+					"z": -9.3
+				},
+				{
+					"x": 1.0,
+					"z": -9.3
+				},
+				{
+					"x": 1.0,
+					"z": -4.7
+				}
+			],
+			"in_out_handles": [],
+			"points_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 1.0,
+					"position_y": 0.0,
+					"position_z": -4.7,
+					"object_type": 1,
+					"assigned_path_point_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -5.0,
+					"position_y": 0.0,
+					"position_z": -4.7,
+					"object_type": 1,
+					"assigned_path_point_idx": 1,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -5.0,
+					"position_y": 0.0,
+					"position_z": -9.3,
+					"object_type": 1,
+					"assigned_path_point_idx": 2,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 1.0,
+					"position_y": 0.0,
+					"position_z": -9.3,
+					"object_type": 1,
+					"assigned_path_point_idx": 3,
+					"snow_f": 0.0
+				}
+			],
+			"lines_objects": [
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/woPathObjectsRooms/wo_room_stone_wall_a.tscn",
+							"position_x": -2.0,
+							"position_y": 0.0,
+							"position_z": -4.7,
+							"rotation_y": -180.0,
+							"scale_x": 6.05,
+							"object_type": 119,
+							"assigned_path_line_idx": 0,
+							"custom_data_g_size": 6.05,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/woPathObjectsRooms/wo_room_stone_wall_a.tscn",
+							"position_x": -5.0,
+							"position_y": 0.0,
+							"position_z": -7.0,
+							"rotation_y": 90.0,
+							"scale_x": 4.65,
+							"object_type": 119,
+							"assigned_path_line_idx": 1,
+							"custom_data_g_size": 4.65000038146973,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/woPathObjectsRooms/wo_room_stone_wall_a.tscn",
+							"position_x": -2.0,
+							"position_y": 0.0,
+							"position_z": -9.3,
+							"scale_x": 6.05,
+							"object_type": 119,
+							"assigned_path_line_idx": 2,
+							"custom_data_g_size": 6.05,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/woPathObjectsRooms/wo_room_stone_wall_a.tscn",
+							"position_x": 1.0,
+							"position_y": 0.0,
+							"position_z": -7.0,
+							"rotation_y": -90.0,
+							"scale_x": 4.65,
+							"object_type": 119,
+							"assigned_path_line_idx": 3,
+							"custom_data_g_size": 4.65000038146973,
+							"snow_f": 0.0
+						}
+					]
+				}
+			],
+			"lines_custom_objects": [
+				{
+					"line_idx": 0,
+					"sites": [
+						1
+					],
+					"site_0_objects": [],
+					"site_1_objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_c.tscn",
+							"position_x": -2.57,
+							"position_y": 0.0,
+							"position_z": -4.7,
+							"rotation_y": -180.0,
+							"object_type": 126,
+							"assigned_path_line_idx": 0,
+							"snow_f": 0.0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_door_b.tscn",
+							"position_x": 0.4,
+							"position_y": 0.0,
+							"position_z": -4.7,
+							"rotation_y": -180.0,
+							"object_type": 125,
+							"assigned_path_line_idx": 0,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"line_idx": 1,
+					"sites": [
+						1
+					],
+					"site_0_objects": [],
+					"site_1_objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_d.tscn",
+							"position_x": -5.0,
+							"position_y": 0.0,
+							"position_z": -7.28,
+							"rotation_y": 90.0,
+							"object_type": 126,
+							"assigned_path_line_idx": 1,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"line_idx": 2,
+					"sites": [
+						1
+					],
+					"site_0_objects": [],
+					"site_1_objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_c.tscn",
+							"position_x": -3.25,
+							"position_y": 0.0,
+							"position_z": -9.3,
+							"object_type": 126,
+							"assigned_path_line_idx": 2,
+							"snow_f": 0.0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_d.tscn",
+							"position_x": -2.06,
+							"position_y": 0.0,
+							"position_z": -9.3,
+							"object_type": 126,
+							"assigned_path_line_idx": 2,
+							"snow_f": 0.0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_d.tscn",
+							"position_x": -0.84,
+							"position_y": 0.0,
+							"position_z": -9.3,
+							"object_type": 126,
+							"assigned_path_line_idx": 2,
+							"snow_f": 0.0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_c.tscn",
+							"position_x": 0.45,
+							"position_y": 0.0,
+							"position_z": -9.3,
+							"object_type": 126,
+							"assigned_path_line_idx": 2,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"line_idx": 3,
+					"sites": [
+						1
+					],
+					"site_0_objects": [],
+					"site_1_objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_c.tscn",
+							"position_x": 1.0,
+							"position_y": 0.0,
+							"position_z": -7.29,
+							"rotation_y": -90.0,
+							"object_type": 126,
+							"assigned_path_line_idx": 3,
+							"snow_f": 0.0
+						}
+					]
+				}
+			],
+			"lines_leaned_points": [],
+			"lines_custom_scales": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"is_closed": true,
+			"click_and_placing_wo": {
+				"filename": "res://Source/World/WorldObjects/wo_placeholder_area.tscn",
+				"position_x": -2.0,
+				"position_y": 0.0,
+				"position_z": -7.0,
+				"object_type": 113,
+				"uid": 6,
+				"assigned_path_area_idx": 33,
+				"snow_f": 0.0
+			},
+			"area_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_c.tscn",
+					"position_x": -1.5,
+					"position_y": 0.0,
+					"position_z": -5.24,
+					"rotation_y": -313.79,
+					"scale_x": 0.96,
+					"scale_z": 0.96,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_e.tscn",
+					"position_x": -2.0,
+					"position_y": 0.0,
+					"position_z": -5.2,
+					"rotation_y": -311.42,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_e.tscn",
+					"position_x": -2.5,
+					"position_y": 0.0,
+					"position_z": -5.24,
+					"rotation_y": -313.45,
+					"scale_x": 0.99,
+					"scale_z": 0.99,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_f.tscn",
+					"position_x": -3.5,
+					"position_y": 0.0,
+					"position_z": -5.23,
+					"rotation_y": -311.92,
+					"scale_x": 0.96,
+					"scale_z": 0.96,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_f.tscn",
+					"position_x": -4.5,
+					"position_y": 0.0,
+					"position_z": -5.15,
+					"rotation_y": -310.57,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_g.tscn",
+					"position_x": -2.0,
+					"position_y": 0.0,
+					"position_z": -4.77,
+					"rotation_y": -179.85,
+					"scale_x": 1.04,
+					"scale_z": 1.04,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_f.tscn",
+					"position_x": -2.5,
+					"position_y": 0.0,
+					"position_z": -4.77,
+					"rotation_y": -180.93,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_a.tscn",
+					"position_x": -3.0,
+					"position_y": 0.0,
+					"position_z": -4.77,
+					"rotation_y": -180.25,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_a.tscn",
+					"position_x": -3.5,
+					"position_y": 0.0,
+					"position_z": -4.77,
+					"rotation_y": -179.28,
+					"scale_x": 1.05,
+					"scale_z": 1.05,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_a.tscn",
+					"position_x": -4.0,
+					"position_y": 0.0,
+					"position_z": -4.77,
+					"rotation_y": -179.6,
+					"scale_x": 0.97,
+					"scale_z": 0.97,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_sign_b.tscn",
+					"position_x": -2.55,
+					"position_y": 0.0,
+					"position_z": -4.75,
+					"rotation_y": -180.0,
+					"scale_x": 1.05,
+					"scale_z": 1.05,
+					"object_type": 141,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_d.tscn",
+					"position_x": -4.54,
+					"position_y": 0.0,
+					"position_z": -5.72,
+					"rotation_y": -41.26,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_c.tscn",
+					"position_x": -4.53,
+					"position_y": 0.0,
+					"position_z": -6.23,
+					"rotation_y": -42.74,
+					"scale_x": 0.95,
+					"scale_z": 0.95,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_c.tscn",
+					"position_x": -4.54,
+					"position_y": 0.0,
+					"position_z": -6.74,
+					"rotation_y": -44.46,
+					"scale_x": 0.97,
+					"scale_z": 0.97,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_a.tscn",
+					"position_x": -4.54,
+					"position_y": 0.0,
+					"position_z": -7.26,
+					"rotation_y": -44.5,
+					"scale_x": 1.03,
+					"scale_z": 1.03,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_c.tscn",
+					"position_x": -4.53,
+					"position_y": 0.0,
+					"position_z": -7.77,
+					"rotation_y": -43.11,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_b.tscn",
+					"position_x": -4.51,
+					"position_y": 0.0,
+					"position_z": -8.28,
+					"rotation_y": -44.07,
+					"scale_x": 0.95,
+					"scale_z": 0.95,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_k.tscn",
+					"position_x": -4.93,
+					"position_y": 0.0,
+					"position_z": -5.21,
+					"rotation_y": 89.6,
+					"scale_x": 0.99,
+					"scale_z": 0.99,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_c.tscn",
+					"position_x": -4.93,
+					"position_y": 0.0,
+					"position_z": -6.74,
+					"rotation_y": 90.56,
+					"scale_x": 0.95,
+					"scale_z": 0.95,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_pub_bar_a.tscn",
+					"position_x": -4.68,
+					"position_y": 0.0,
+					"position_z": -5.48,
+					"rotation_y": 88.87,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 124,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_crate_single_b.tscn",
+					"position_x": -4.9,
+					"position_y": 0.0,
+					"position_z": -6.25,
+					"rotation_y": 90.33,
+					"scale_x": 0.8,
+					"scale_z": 0.8,
+					"object_type": 143,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_crate_single_b.tscn",
+					"position_x": -4.91,
+					"position_y": 0.0,
+					"position_z": -6.29,
+					"rotation_y": 89.04,
+					"scale_x": 1.11,
+					"scale_z": 1.11,
+					"object_type": 143,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_crate_single_b.tscn",
+					"position_x": -4.91,
+					"position_y": 0.0,
+					"position_z": -6.41,
+					"rotation_y": 88.31,
+					"scale_x": 1.13,
+					"scale_z": 1.13,
+					"object_type": 143,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_crate_single_b.tscn",
+					"position_x": -4.92,
+					"position_y": 0.0,
+					"position_z": -6.35,
+					"rotation_y": 90.3,
+					"scale_x": 0.99,
+					"scale_z": 0.99,
+					"object_type": 143,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_fireplace_b.tscn",
+					"position_x": -4.85,
+					"position_y": 0.0,
+					"position_z": -8.28,
+					"rotation_y": 0.38,
+					"scale_x": 1.08,
+					"scale_z": 1.08,
+					"object_type": 128,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_sign_b.tscn",
+					"position_x": -4.95,
+					"position_y": 0.0,
+					"position_z": -5.77,
+					"rotation_y": 90.0,
+					"scale_x": 0.92,
+					"scale_z": 0.92,
+					"object_type": 141,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_d.tscn",
+					"position_x": -4.0,
+					"position_y": 0.0,
+					"position_z": -8.79,
+					"rotation_y": -131.43,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_e.tscn",
+					"position_x": -3.5,
+					"position_y": 0.0,
+					"position_z": -8.76,
+					"rotation_y": -132.39,
+					"scale_x": 1.04,
+					"scale_z": 1.04,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_e.tscn",
+					"position_x": -3.0,
+					"position_y": 0.0,
+					"position_z": -8.84,
+					"rotation_y": -131.03,
+					"scale_x": 1.05,
+					"scale_z": 1.05,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_e.tscn",
+					"position_x": -2.5,
+					"position_y": 0.0,
+					"position_z": -8.81,
+					"rotation_y": -132.76,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_d.tscn",
+					"position_x": -2.0,
+					"position_y": 0.0,
+					"position_z": -8.75,
+					"rotation_y": -132.39,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_d.tscn",
+					"position_x": -1.5,
+					"position_y": 0.0,
+					"position_z": -8.83,
+					"rotation_y": -132.53,
+					"scale_x": 1.05,
+					"scale_z": 1.05,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_d.tscn",
+					"position_x": -1.0,
+					"position_y": 0.0,
+					"position_z": -8.82,
+					"rotation_y": -133.98,
+					"scale_x": 1.03,
+					"scale_z": 1.03,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_c.tscn",
+					"position_x": -0.5,
+					"position_y": 0.0,
+					"position_z": -8.8,
+					"rotation_y": -132.69,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_c.tscn",
+					"position_x": 0.5,
+					"position_y": 0.0,
+					"position_z": -8.78,
+					"rotation_y": -132.1,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_j.tscn",
+					"position_x": -3.5,
+					"position_y": 0.0,
+					"position_z": -9.23,
+					"rotation_y": -0.58,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_i.tscn",
+					"position_x": -3.0,
+					"position_y": 0.0,
+					"position_z": -9.23,
+					"rotation_y": 0.15,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_e.tscn",
+					"position_x": -2.0,
+					"position_y": 0.0,
+					"position_z": -9.23,
+					"rotation_y": -0.13,
+					"scale_x": 1.03,
+					"scale_z": 1.03,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_i.tscn",
+					"position_x": 0.0,
+					"position_y": 0.0,
+					"position_z": -9.23,
+					"rotation_y": 0.66,
+					"scale_x": 0.97,
+					"scale_z": 0.97,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_music_equipment_a.tscn",
+					"position_x": 0.5,
+					"position_y": 0.0,
+					"position_z": -8.9,
+					"rotation_y": -44.5,
+					"scale_x": 1.08,
+					"scale_z": 1.08,
+					"object_type": 144,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_water_source_a.tscn",
+					"position_x": -4.5,
+					"position_y": 0.0,
+					"position_z": -9.2,
+					"rotation_y": -0.27,
+					"scale_x": 0.92,
+					"scale_z": 0.92,
+					"object_type": 138,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_sign_b.tscn",
+					"position_x": -1.95,
+					"position_y": 0.0,
+					"position_z": -9.25,
+					"scale_x": 1.06,
+					"scale_z": 1.06,
+					"object_type": 141,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_a.tscn",
+					"position_x": 0.49,
+					"position_y": 0.0,
+					"position_z": -7.77,
+					"rotation_y": -222.51,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_d.tscn",
+					"position_x": 0.53,
+					"position_y": 0.0,
+					"position_z": -6.74,
+					"rotation_y": -220.78,
+					"scale_x": 1.04,
+					"scale_z": 1.04,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_d.tscn",
+					"position_x": 0.51,
+					"position_y": 0.0,
+					"position_z": -6.23,
+					"rotation_y": -220.93,
+					"scale_x": 0.97,
+					"scale_z": 0.97,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_e.tscn",
+					"position_x": 0.53,
+					"position_y": 0.0,
+					"position_z": -5.72,
+					"rotation_y": -223.61,
+					"scale_x": 0.96,
+					"scale_z": 0.96,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_c.tscn",
+					"position_x": 0.52,
+					"position_y": 0.0,
+					"position_z": -5.21,
+					"rotation_y": -220.94,
+					"scale_x": 0.96,
+					"scale_z": 0.96,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_i.tscn",
+					"position_x": 0.93,
+					"position_y": 0.0,
+					"position_z": -8.79,
+					"rotation_y": -89.86,
+					"scale_x": 0.99,
+					"scale_z": 0.99,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_k.tscn",
+					"position_x": 0.93,
+					"position_y": 0.0,
+					"position_z": -7.77,
+					"rotation_y": -89.22,
+					"scale_x": 1.01,
+					"scale_z": 1.01,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_d.tscn",
+					"position_x": 0.93,
+					"position_y": 0.0,
+					"position_z": -7.26,
+					"rotation_y": -89.1,
+					"scale_x": 0.99,
+					"scale_z": 0.99,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_g.tscn",
+					"position_x": 0.93,
+					"position_y": 0.0,
+					"position_z": -6.74,
+					"rotation_y": -90.1,
+					"scale_x": 1.01,
+					"scale_z": 1.01,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_f.tscn",
+					"position_x": 0.93,
+					"position_y": 0.0,
+					"position_z": -5.21,
+					"rotation_y": -90.85,
+					"scale_x": 1.01,
+					"scale_z": 1.01,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_water_source_a.tscn",
+					"position_x": 0.9,
+					"position_y": 0.0,
+					"position_z": -8.79,
+					"rotation_y": -89.42,
+					"scale_x": 0.83,
+					"scale_z": 0.83,
+					"object_type": 138,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_sign_b.tscn",
+					"position_x": 0.95,
+					"position_y": 0.0,
+					"position_z": -6.18,
+					"rotation_y": -90.0,
+					"object_type": 141,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_carpet_e.tscn",
+					"position_x": -0.99,
+					"position_y": 0.0,
+					"position_z": -6.15,
+					"rotation_y": -108.56,
+					"scale_x": 1.04,
+					"scale_z": 1.04,
+					"object_type": 130,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_carpet_a.tscn",
+					"position_x": -2.09,
+					"position_y": 0.0,
+					"position_z": -6.15,
+					"rotation_y": -316.25,
+					"scale_x": 1.17,
+					"scale_z": 1.17,
+					"object_type": 130,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_carpet_f.tscn",
+					"position_x": -2.46,
+					"position_y": 0.0,
+					"position_z": -6.15,
+					"rotation_y": -285.95,
+					"scale_x": 0.84,
+					"scale_z": 0.84,
+					"object_type": 130,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_carpet_c.tscn",
+					"position_x": -3.1,
+					"position_y": 0.0,
+					"position_z": -6.25,
+					"rotation_y": -164.41,
+					"scale_x": 1.2,
+					"scale_z": 1.2,
+					"object_type": 130,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_carpet_d.tscn",
+					"position_x": -3.1,
+					"position_y": 0.0,
+					"position_z": -6.81,
+					"rotation_y": -175.01,
+					"scale_x": 1.06,
+					"scale_z": 1.06,
+					"object_type": 130,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_carpet_d.tscn",
+					"position_x": -3.1,
+					"position_y": 0.0,
+					"position_z": -7.0,
+					"rotation_y": -199.01,
+					"scale_x": 0.89,
+					"scale_z": 0.89,
+					"object_type": 130,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_carpet_d.tscn",
+					"position_x": -3.1,
+					"position_y": 0.0,
+					"position_z": -7.75,
+					"rotation_y": -22.57,
+					"scale_x": 0.86,
+					"scale_z": 0.86,
+					"object_type": 130,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_carpet_d.tscn",
+					"position_x": -2.46,
+					"position_y": 0.0,
+					"position_z": -7.85,
+					"rotation_y": -82.26,
+					"scale_x": 1.12,
+					"scale_z": 1.12,
+					"object_type": 130,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_carpet_f.tscn",
+					"position_x": -1.72,
+					"position_y": 0.0,
+					"position_z": -7.85,
+					"rotation_y": -180.44,
+					"object_type": 130,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_carpet_e.tscn",
+					"position_x": -0.99,
+					"position_y": 0.0,
+					"position_z": -7.85,
+					"rotation_y": -255.19,
+					"scale_x": 0.8,
+					"scale_z": 0.8,
+					"object_type": 130,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_carpet_h.tscn",
+					"position_x": -0.9,
+					"position_y": 0.0,
+					"position_z": -7.38,
+					"rotation_y": -289.89,
+					"object_type": 130,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_carpet_a.tscn",
+					"position_x": -0.9,
+					"position_y": 0.0,
+					"position_z": -6.44,
+					"rotation_y": -207.15,
+					"scale_x": 1.08,
+					"scale_z": 1.08,
+					"object_type": 130,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_carpet_g.tscn",
+					"position_x": -2.0,
+					"position_y": 0.0,
+					"position_z": -7.1,
+					"rotation_y": -162.73,
+					"scale_x": 0.96,
+					"scale_z": 0.96,
+					"object_type": 130,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_d.tscn",
+					"position_x": -1.92,
+					"position_y": 0.0,
+					"position_z": -6.23,
+					"rotation_y": -221.77,
+					"scale_x": 1.03,
+					"scale_z": 1.03,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_d.tscn",
+					"position_x": -2.75,
+					"position_y": 0.0,
+					"position_z": -6.23,
+					"rotation_y": -220.77,
+					"scale_x": 1.05,
+					"scale_z": 1.05,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_e.tscn",
+					"position_x": -3.0,
+					"position_y": 0.0,
+					"position_z": -6.32,
+					"rotation_y": -221.93,
+					"scale_x": 1.05,
+					"scale_z": 1.05,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_c.tscn",
+					"position_x": -3.0,
+					"position_y": 0.0,
+					"position_z": -6.83,
+					"rotation_y": -220.74,
+					"scale_x": 0.99,
+					"scale_z": 0.99,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_f.tscn",
+					"position_x": -3.0,
+					"position_y": 0.0,
+					"position_z": -7.68,
+					"rotation_y": -223.21,
+					"scale_x": 0.96,
+					"scale_z": 0.96,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_e.tscn",
+					"position_x": -2.42,
+					"position_y": 0.0,
+					"position_z": -7.77,
+					"rotation_y": -222.53,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_d.tscn",
+					"position_x": -1.42,
+					"position_y": 0.0,
+					"position_z": -7.77,
+					"rotation_y": -220.72,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_f.tscn",
+					"position_x": -1.0,
+					"position_y": 0.0,
+					"position_z": -7.34,
+					"rotation_y": -221.78,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_c.tscn",
+					"position_x": -1.0,
+					"position_y": 0.0,
+					"position_z": -6.49,
+					"rotation_y": -221.86,
+					"scale_x": 1.04,
+					"scale_z": 1.04,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				}
+			],
+			"texture_type": 7,
+			"line_object_type": 119,
+			"window_scene_idx": 3
+		},
+		{
+			"filename": "res://Source/World/Plots/Rooms/papr_kitchen.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 0.0,
+			"path_type": 53,
+			"main_points": [
+				{
+					"x": 5.0,
+					"z": -4.7
+				},
+				{
+					"x": 1.0,
+					"z": -4.7
+				},
+				{
+					"x": 1.0,
+					"z": -9.3
+				},
+				{
+					"x": 5.0,
+					"z": -9.3
+				},
+				{
+					"x": 5.0,
+					"z": -4.7
+				}
+			],
+			"in_out_handles": [],
+			"points_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 5.0,
+					"position_y": 0.0,
+					"position_z": -4.7,
+					"object_type": 1,
+					"assigned_path_point_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 1.0,
+					"position_y": 0.0,
+					"position_z": -4.7,
+					"object_type": 1,
+					"assigned_path_point_idx": 1,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 1.0,
+					"position_y": 0.0,
+					"position_z": -9.3,
+					"object_type": 1,
+					"assigned_path_point_idx": 2,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 5.0,
+					"position_y": 0.0,
+					"position_z": -9.3,
+					"object_type": 1,
+					"assigned_path_point_idx": 3,
+					"snow_f": 0.0
+				}
+			],
+			"lines_objects": [
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/woPathObjectsRooms/wo_room_stone_wall_a.tscn",
+							"position_x": 3.0,
+							"position_y": 0.0,
+							"position_z": -4.7,
+							"rotation_y": -180.0,
+							"scale_x": 4.05,
+							"object_type": 119,
+							"assigned_path_line_idx": 0,
+							"custom_data_g_size": 4.05,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/woPathObjectsRooms/wo_room_stone_wall_a.tscn",
+							"position_x": 1.0,
+							"position_y": 0.0,
+							"position_z": -7.0,
+							"rotation_y": 90.0,
+							"scale_x": 4.65,
+							"object_type": 119,
+							"assigned_path_line_idx": 1,
+							"custom_data_g_size": 4.65000038146973,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/woPathObjectsRooms/wo_room_stone_wall_a.tscn",
+							"position_x": 3.0,
+							"position_y": 0.0,
+							"position_z": -9.3,
+							"scale_x": 4.05,
+							"object_type": 119,
+							"assigned_path_line_idx": 2,
+							"custom_data_g_size": 4.05,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/woPathObjectsRooms/wo_room_stone_wall_a.tscn",
+							"position_x": 5.0,
+							"position_y": 0.0,
+							"position_z": -7.0,
+							"rotation_y": -90.0,
+							"scale_x": 4.65,
+							"object_type": 119,
+							"assigned_path_line_idx": 3,
+							"custom_data_g_size": 4.65000038146973,
+							"snow_f": 0.0
+						}
+					]
+				}
+			],
+			"lines_custom_objects": [
+				{
+					"line_idx": 0,
+					"sites": [
+						1
+					],
+					"site_0_objects": [],
+					"site_1_objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_door_e.tscn",
+							"position_x": 2.33,
+							"position_y": 0.0,
+							"position_z": -4.7,
+							"rotation_y": -180.0,
+							"object_type": 125,
+							"assigned_path_line_idx": 0,
+							"snow_f": 0.0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_e.tscn",
+							"position_x": 4.31,
+							"position_y": 0.0,
+							"position_z": -4.7,
+							"rotation_y": -180.0,
+							"object_type": 126,
+							"assigned_path_line_idx": 0,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"line_idx": 1,
+					"sites": [
+						1
+					],
+					"site_0_objects": [],
+					"site_1_objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_f.tscn",
+							"position_x": 1.0,
+							"position_y": 0.0,
+							"position_z": -7.29,
+							"rotation_y": 90.0,
+							"object_type": 126,
+							"assigned_path_line_idx": 1,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"line_idx": 2,
+					"sites": [
+						1
+					],
+					"site_0_objects": [],
+					"site_1_objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_e.tscn",
+							"position_x": 2.96,
+							"position_y": 0.0,
+							"position_z": -9.3,
+							"object_type": 126,
+							"assigned_path_line_idx": 2,
+							"snow_f": 0.0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_e.tscn",
+							"position_x": 4.37,
+							"position_y": 0.0,
+							"position_z": -9.3,
+							"object_type": 126,
+							"assigned_path_line_idx": 2,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"line_idx": 3,
+					"sites": [
+						1
+					],
+					"site_0_objects": [],
+					"site_1_objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_e.tscn",
+							"position_x": 5.0,
+							"position_y": 0.0,
+							"position_z": -7.34,
+							"rotation_y": -90.0,
+							"object_type": 126,
+							"assigned_path_line_idx": 3,
+							"snow_f": 0.0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_e.tscn",
+							"position_x": 5.0,
+							"position_y": 0.0,
+							"position_z": -6.04,
+							"rotation_y": -90.0,
+							"object_type": 126,
+							"assigned_path_line_idx": 3,
+							"snow_f": 0.0
+						}
+					]
+				}
+			],
+			"lines_leaned_points": [],
+			"lines_custom_scales": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"is_closed": true,
+			"click_and_placing_wo": {
+				"filename": "res://Source/World/WorldObjects/wo_placeholder_area.tscn",
+				"position_x": 3.0,
+				"position_y": 0.0,
+				"position_z": -7.0,
+				"object_type": 113,
+				"uid": 7,
+				"assigned_path_area_idx": 33,
+				"snow_f": 0.0
+			},
+			"area_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_fireplace_g.tscn",
+					"position_x": 3.0,
+					"position_y": 0.0,
+					"position_z": -7.0,
+					"rotation_y": -183.27,
+					"scale_x": 1.19,
+					"scale_z": 1.19,
+					"object_type": 128,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_water_source_b.tscn",
+					"position_x": 4.68,
+					"position_y": 0.0,
+					"position_z": -4.8,
+					"rotation_y": -178.8,
+					"scale_x": 1.11,
+					"scale_z": 1.11,
+					"object_type": 138,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_j.tscn",
+					"position_x": 2.5,
+					"position_y": 0.0,
+					"position_z": -4.77,
+					"rotation_y": -179.65,
+					"scale_x": 1.01,
+					"scale_z": 1.01,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_d.tscn",
+					"position_x": 2.0,
+					"position_y": 0.0,
+					"position_z": -4.77,
+					"rotation_y": -179.67,
+					"scale_x": 1.04,
+					"scale_z": 1.04,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_c.tscn",
+					"position_x": 1.97,
+					"position_y": 0.0,
+					"position_z": -4.82,
+					"rotation_y": -236.54,
+					"scale_x": 0.88,
+					"scale_z": 0.88,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_c.tscn",
+					"position_x": 1.31,
+					"position_y": 0.0,
+					"position_z": -4.82,
+					"rotation_y": -266.07,
+					"scale_x": 0.8,
+					"scale_z": 0.8,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_f.tscn",
+					"position_x": 1.07,
+					"position_y": 0.0,
+					"position_z": -7.77,
+					"rotation_y": 89.27,
+					"scale_x": 1.01,
+					"scale_z": 1.01,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_h.tscn",
+					"position_x": 1.07,
+					"position_y": 0.0,
+					"position_z": -8.79,
+					"rotation_y": 89.68,
+					"scale_x": 0.99,
+					"scale_z": 0.99,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_anvil_a.tscn",
+					"position_x": 1.07,
+					"position_y": 0.0,
+					"position_z": -6.74,
+					"rotation_y": 90.69,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_q.tscn",
+					"position_x": 1.07,
+					"position_y": 0.0,
+					"position_z": -8.79,
+					"rotation_y": 89.68,
+					"scale_x": 1.03,
+					"scale_z": 1.03,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_f.tscn",
+					"position_x": 1.12,
+					"position_y": 0.0,
+					"position_z": -6.72,
+					"rotation_y": -221.17,
+					"scale_x": 0.8,
+					"scale_z": 0.8,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_e.tscn",
+					"position_x": 1.12,
+					"position_y": 0.0,
+					"position_z": -7.18,
+					"rotation_y": 18.42,
+					"scale_x": 0.87,
+					"scale_z": 0.87,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_f.tscn",
+					"position_x": 1.12,
+					"position_y": 0.0,
+					"position_z": -7.77,
+					"rotation_y": 46.82,
+					"scale_x": 0.83,
+					"scale_z": 0.83,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_c.tscn",
+					"position_x": 1.12,
+					"position_y": 0.0,
+					"position_z": -8.78,
+					"rotation_y": 22.67,
+					"scale_x": 0.89,
+					"scale_z": 0.89,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_sign_c.tscn",
+					"position_x": 4.53,
+					"position_y": 0.0,
+					"position_z": -9.25,
+					"scale_x": 0.96,
+					"scale_z": 0.96,
+					"object_type": 141,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_j.tscn",
+					"position_x": 2.0,
+					"position_y": 0.0,
+					"position_z": -9.23,
+					"rotation_y": -0.94,
+					"scale_x": 0.99,
+					"scale_z": 0.99,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_b.tscn",
+					"position_x": 4.0,
+					"position_y": 0.0,
+					"position_z": -9.23,
+					"rotation_y": 0.22,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_e.tscn",
+					"position_x": 3.0,
+					"position_y": 0.0,
+					"position_z": -9.23,
+					"rotation_y": 0.45,
+					"scale_x": 0.97,
+					"scale_z": 0.97,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_e.tscn",
+					"position_x": 2.08,
+					"position_y": 0.0,
+					"position_z": -9.18,
+					"rotation_y": -287.52,
+					"scale_x": 0.9,
+					"scale_z": 0.9,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_a.tscn",
+					"position_x": 2.53,
+					"position_y": 0.0,
+					"position_z": -9.18,
+					"rotation_y": -142.85,
+					"scale_x": 0.85,
+					"scale_z": 0.85,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0,
+					"custom_layer": 115
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_g.tscn",
+					"position_x": 2.95,
+					"position_y": 0.0,
+					"position_z": -9.18,
+					"rotation_y": -298.8,
+					"scale_x": 0.89,
+					"scale_z": 0.89,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_c.tscn",
+					"position_x": 3.46,
+					"position_y": 0.0,
+					"position_z": -9.18,
+					"rotation_y": -278.27,
+					"scale_x": 0.9,
+					"scale_z": 0.9,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_sign_c.tscn",
+					"position_x": 4.95,
+					"position_y": 0.0,
+					"position_z": -5.01,
+					"rotation_y": -90.0,
+					"scale_x": 0.91,
+					"scale_z": 0.91,
+					"object_type": 141,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_j.tscn",
+					"position_x": 4.93,
+					"position_y": 0.0,
+					"position_z": -7.77,
+					"rotation_y": -89.93,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_d.tscn",
+					"position_x": 4.93,
+					"position_y": 0.0,
+					"position_z": -5.21,
+					"rotation_y": -90.29,
+					"scale_x": 1.04,
+					"scale_z": 1.04,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_t.tscn",
+					"position_x": 4.93,
+					"position_y": 0.0,
+					"position_z": -8.79,
+					"rotation_y": -90.33,
+					"scale_x": 0.99,
+					"scale_z": 0.99,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_anvil_b.tscn",
+					"position_x": 4.93,
+					"position_y": 0.0,
+					"position_z": -7.26,
+					"rotation_y": -89.8,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_i.tscn",
+					"position_x": 4.93,
+					"position_y": 0.0,
+					"position_z": -6.23,
+					"rotation_y": -90.46,
+					"scale_x": 0.96,
+					"scale_z": 0.96,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_q.tscn",
+					"position_x": 4.93,
+					"position_y": 0.0,
+					"position_z": -5.21,
+					"rotation_y": -89.57,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_d.tscn",
+					"position_x": 4.88,
+					"position_y": 0.0,
+					"position_z": -8.33,
+					"rotation_y": -314.09,
+					"scale_x": 0.87,
+					"scale_z": 0.87,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_d.tscn",
+					"position_x": 4.88,
+					"position_y": 0.0,
+					"position_z": -7.73,
+					"rotation_y": -267.18,
+					"scale_x": 0.81,
+					"scale_z": 0.81,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_d.tscn",
+					"position_x": 4.88,
+					"position_y": 0.0,
+					"position_z": -6.64,
+					"rotation_y": -267.78,
+					"scale_x": 0.88,
+					"scale_z": 0.88,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_e.tscn",
+					"position_x": 4.88,
+					"position_y": 0.0,
+					"position_z": -5.33,
+					"rotation_y": -434.5,
+					"scale_x": 0.9,
+					"scale_z": 0.9,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_branch_a.tscn",
+					"position_x": 3.04,
+					"position_y": 0.0,
+					"position_z": -6.93,
+					"rotation_y": -59.94,
+					"scale_x": 0.9,
+					"scale_z": 0.9,
+					"object_type": 14,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_branch_a.tscn",
+					"position_x": 3.36,
+					"position_y": 0.0,
+					"position_z": -6.96,
+					"rotation_y": -235.95,
+					"scale_x": 0.94,
+					"scale_z": 0.94,
+					"object_type": 14,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_water_source_g.tscn",
+					"position_x": 1.99,
+					"position_y": 0.0,
+					"position_z": -5.86,
+					"rotation_y": -192.33,
+					"scale_x": 1.07,
+					"scale_z": 1.07,
+					"object_type": 138,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table3_b.tscn",
+					"position_x": 2.02,
+					"position_y": 0.0,
+					"position_z": -8.17,
+					"rotation_y": 128.99,
+					"scale_x": 1.03,
+					"scale_z": 1.03,
+					"object_type": 135,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_r.tscn",
+					"position_x": 3.0,
+					"position_y": 0.0,
+					"position_z": -7.93,
+					"rotation_y": -1.31,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_r.tscn",
+					"position_x": 3.79,
+					"position_y": 0.0,
+					"position_z": -7.7,
+					"rotation_y": -91.48,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_r.tscn",
+					"position_x": 3.81,
+					"position_y": 0.0,
+					"position_z": -6.3,
+					"rotation_y": -89.7,
+					"scale_x": 1.05,
+					"scale_z": 1.05,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				}
+			],
+			"texture_type": 3,
+			"line_object_type": 119,
+			"window_scene_idx": 5
+		},
+		{
+			"filename": "res://Source/World/Plots/Rooms/papr_blacksmith.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 0.0,
+			"path_type": 57,
+			"main_points": [
+				{
+					"x": 14.0,
+					"z": -0.7
+				},
+				{
+					"x": 9.0,
+					"z": -0.7
+				},
+				{
+					"x": 9.0,
+					"z": -5.7
+				},
+				{
+					"x": 14.0,
+					"z": -5.7
+				},
+				{
+					"x": 14.0,
+					"z": -0.7
+				}
+			],
+			"in_out_handles": [],
+			"points_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 14.0,
+					"position_y": 0.0,
+					"position_z": -0.7,
+					"object_type": 1,
+					"assigned_path_point_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 9.0,
+					"position_y": 0.0,
+					"position_z": -0.7,
+					"object_type": 1,
+					"assigned_path_point_idx": 1,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 9.0,
+					"position_y": 0.0,
+					"position_z": -5.7,
+					"object_type": 1,
+					"assigned_path_point_idx": 2,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 14.0,
+					"position_y": 0.0,
+					"position_z": -5.7,
+					"object_type": 1,
+					"assigned_path_point_idx": 3,
+					"snow_f": 0.0
+				}
+			],
+			"lines_objects": [
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/woPathObjectsRooms/wo_room_wood_wall_a.tscn",
+							"position_x": 11.5,
+							"position_y": 0.0,
+							"position_z": -0.7,
+							"rotation_y": -180.0,
+							"scale_x": 5.05,
+							"object_type": 115,
+							"assigned_path_line_idx": 0,
+							"custom_data_g_size": 5.05,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/woPathObjectsRooms/wo_room_wood_wall_a.tscn",
+							"position_x": 9.0,
+							"position_y": 0.0,
+							"position_z": -3.2,
+							"rotation_y": 90.0,
+							"scale_x": 5.05,
+							"object_type": 115,
+							"assigned_path_line_idx": 1,
+							"custom_data_g_size": 5.05,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/woPathObjectsRooms/wo_room_wood_wall_a.tscn",
+							"position_x": 11.5,
+							"position_y": 0.0,
+							"position_z": -5.7,
+							"scale_x": 5.05,
+							"object_type": 115,
+							"assigned_path_line_idx": 2,
+							"custom_data_g_size": 5.05,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/woPathObjectsRooms/wo_room_wood_wall_a.tscn",
+							"position_x": 14.0,
+							"position_y": 0.0,
+							"position_z": -3.2,
+							"rotation_y": -90.0,
+							"scale_x": 5.05,
+							"object_type": 115,
+							"assigned_path_line_idx": 3,
+							"custom_data_g_size": 5.05,
+							"snow_f": 0.0
+						}
+					]
+				}
+			],
+			"lines_custom_objects": [
+				{
+					"line_idx": 0,
+					"sites": [
+						1
+					],
+					"site_0_objects": [],
+					"site_1_objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_f.tscn",
+							"position_x": 9.63,
+							"position_y": 0.0,
+							"position_z": -0.7,
+							"rotation_y": -180.0,
+							"object_type": 126,
+							"assigned_path_line_idx": 0,
+							"snow_f": 0.0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_door_f.tscn",
+							"position_x": 12.75,
+							"position_y": 0.0,
+							"position_z": -0.7,
+							"rotation_y": -180.0,
+							"object_type": 125,
+							"assigned_path_line_idx": 0,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"line_idx": 1,
+					"sites": [
+						1
+					],
+					"site_0_objects": [],
+					"site_1_objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_e.tscn",
+							"position_x": 9.0,
+							"position_y": 0.0,
+							"position_z": -3.14,
+							"rotation_y": 90.0,
+							"object_type": 126,
+							"assigned_path_line_idx": 1,
+							"snow_f": 0.0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_f.tscn",
+							"position_x": 9.0,
+							"position_y": 0.0,
+							"position_z": -5.02,
+							"rotation_y": 90.0,
+							"object_type": 126,
+							"assigned_path_line_idx": 1,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"line_idx": 2,
+					"sites": [
+						1
+					],
+					"site_0_objects": [],
+					"site_1_objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_e.tscn",
+							"position_x": 10.89,
+							"position_y": 0.0,
+							"position_z": -5.7,
+							"object_type": 126,
+							"assigned_path_line_idx": 2,
+							"snow_f": 0.0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_e.tscn",
+							"position_x": 12.12,
+							"position_y": 0.0,
+							"position_z": -5.7,
+							"object_type": 126,
+							"assigned_path_line_idx": 2,
+							"snow_f": 0.0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_f.tscn",
+							"position_x": 13.36,
+							"position_y": 0.0,
+							"position_z": -5.7,
+							"object_type": 126,
+							"assigned_path_line_idx": 2,
+							"snow_f": 0.0
+						}
+					]
+				},
+				{
+					"line_idx": 3,
+					"sites": [
+						1
+					],
+					"site_0_objects": [],
+					"site_1_objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_e.tscn",
+							"position_x": 14.0,
+							"position_y": 0.0,
+							"position_z": -3.81,
+							"rotation_y": -90.0,
+							"object_type": 126,
+							"assigned_path_line_idx": 3,
+							"snow_f": 0.0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_window_e.tscn",
+							"position_x": 14.0,
+							"position_y": 0.0,
+							"position_z": -1.32,
+							"rotation_y": -90.0,
+							"object_type": 126,
+							"assigned_path_line_idx": 3,
+							"snow_f": 0.0
+						}
+					]
+				}
+			],
+			"lines_leaned_points": [],
+			"lines_custom_scales": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"is_closed": true,
+			"click_and_placing_wo": {
+				"filename": "res://Source/World/WorldObjects/wo_placeholder_area.tscn",
+				"position_x": 11.5,
+				"position_y": 0.0,
+				"position_z": -3.2,
+				"object_type": 113,
+				"uid": 8,
+				"assigned_path_area_idx": 33,
+				"snap_to_grid_position_offset_x": 0.0,
+				"snap_to_grid_position_offset_y": -0.2,
+				"snow_f": 0.0
+			},
+			"area_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_k.tscn",
+					"position_x": 11.5,
+					"position_y": 0.0,
+					"position_z": -0.77,
+					"rotation_y": -180.65,
+					"scale_x": 0.97,
+					"scale_z": 0.97,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_b.tscn",
+					"position_x": 10.0,
+					"position_y": 0.0,
+					"position_z": -0.77,
+					"rotation_y": -179.1,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_m.tscn",
+					"position_x": 10.5,
+					"position_y": 0.0,
+					"position_z": -0.77,
+					"rotation_y": -179.6,
+					"scale_x": 1.05,
+					"scale_z": 1.05,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_c.tscn",
+					"position_x": 10.83,
+					"position_y": 0.0,
+					"position_z": -0.82,
+					"rotation_y": -449.73,
+					"scale_x": 0.85,
+					"scale_z": 0.85,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_f.tscn",
+					"position_x": 9.6,
+					"position_y": 0.0,
+					"position_z": -0.82,
+					"rotation_y": -395.94,
+					"scale_x": 0.8,
+					"scale_z": 0.8,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_o.tscn",
+					"position_x": 9.4,
+					"position_y": 0.0,
+					"position_z": -5.13,
+					"rotation_y": 45.0,
+					"scale_x": 0.97,
+					"scale_z": 0.97,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_f.tscn",
+					"position_x": 9.07,
+					"position_y": 0.0,
+					"position_z": -1.7,
+					"rotation_y": 90.15,
+					"scale_x": 1.05,
+					"scale_z": 1.05,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_e.tscn",
+					"position_x": 9.07,
+					"position_y": 0.0,
+					"position_z": -2.2,
+					"rotation_y": 90.66,
+					"scale_x": 1.05,
+					"scale_z": 1.05,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_f.tscn",
+					"position_x": 9.07,
+					"position_y": 0.0,
+					"position_z": -1.2,
+					"rotation_y": 89.74,
+					"scale_x": 0.99,
+					"scale_z": 0.99,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_d.tscn",
+					"position_x": 9.07,
+					"position_y": 0.0,
+					"position_z": -1.7,
+					"rotation_y": 90.33,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_g.tscn",
+					"position_x": 9.07,
+					"position_y": 0.0,
+					"position_z": -2.7,
+					"rotation_y": 89.65,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_r.tscn",
+					"position_x": 9.07,
+					"position_y": 0.0,
+					"position_z": -3.7,
+					"rotation_y": 90.63,
+					"scale_x": 0.96,
+					"scale_z": 0.96,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_c.tscn",
+					"position_x": 9.12,
+					"position_y": 0.0,
+					"position_z": -2.18,
+					"rotation_y": -174.96,
+					"scale_x": 0.84,
+					"scale_z": 0.84,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_g.tscn",
+					"position_x": 9.12,
+					"position_y": 0.0,
+					"position_z": -3.16,
+					"rotation_y": -108.74,
+					"scale_x": 0.82,
+					"scale_z": 0.82,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_c.tscn",
+					"position_x": 9.12,
+					"position_y": 0.0,
+					"position_z": -4.39,
+					"rotation_y": -136.35,
+					"scale_x": 0.81,
+					"scale_z": 0.81,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_fireplace_h.tscn",
+					"position_x": 13.49,
+					"position_y": 0.0,
+					"position_z": -5.55,
+					"rotation_y": -88.97,
+					"scale_x": 0.92,
+					"scale_z": 0.92,
+					"object_type": 128,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_branch_c.tscn",
+					"position_x": 13.64,
+					"position_y": 0.0,
+					"position_z": -5.14,
+					"rotation_y": -315.67,
+					"scale_x": 0.93,
+					"scale_z": 0.93,
+					"object_type": 14,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_sign_b.tscn",
+					"position_x": 11.15,
+					"position_y": 0.0,
+					"position_z": -5.65,
+					"scale_x": 1.05,
+					"scale_z": 1.05,
+					"object_type": 141,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_b.tscn",
+					"position_x": 9.5,
+					"position_y": 0.0,
+					"position_z": -5.63,
+					"rotation_y": -0.05,
+					"scale_x": 1.01,
+					"scale_z": 1.01,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_c.tscn",
+					"position_x": 10.5,
+					"position_y": 0.0,
+					"position_z": -5.63,
+					"rotation_y": -0.63,
+					"scale_x": 1.01,
+					"scale_z": 1.01,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_i.tscn",
+					"position_x": 11.0,
+					"position_y": 0.0,
+					"position_z": -5.63,
+					"rotation_y": -0.44,
+					"scale_x": 1.03,
+					"scale_z": 1.03,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_d.tscn",
+					"position_x": 11.5,
+					"position_y": 0.0,
+					"position_z": -5.63,
+					"rotation_y": 0.6,
+					"scale_x": 1.01,
+					"scale_z": 1.01,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_a.tscn",
+					"position_x": 12.0,
+					"position_y": 0.0,
+					"position_z": -5.63,
+					"rotation_y": 0.43,
+					"scale_x": 0.97,
+					"scale_z": 0.97,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_i.tscn",
+					"position_x": 13.0,
+					"position_y": 0.0,
+					"position_z": -5.63,
+					"rotation_y": -0.47,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_q.tscn",
+					"position_x": 12.0,
+					"position_y": 0.0,
+					"position_z": -5.63,
+					"rotation_y": -0.12,
+					"scale_x": 0.99,
+					"scale_z": 0.99,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_f.tscn",
+					"position_x": 12.5,
+					"position_y": 0.0,
+					"position_z": -5.63,
+					"rotation_y": 0.39,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_g.tscn",
+					"position_x": 13.0,
+					"position_y": 0.0,
+					"position_z": -5.63,
+					"rotation_y": -0.16,
+					"scale_x": 1.04,
+					"scale_z": 1.04,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_g.tscn",
+					"position_x": 9.61,
+					"position_y": 0.0,
+					"position_z": -5.58,
+					"rotation_y": -321.54,
+					"scale_x": 0.86,
+					"scale_z": 0.86,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_c.tscn",
+					"position_x": 10.15,
+					"position_y": 0.0,
+					"position_z": -5.58,
+					"rotation_y": -44.87,
+					"scale_x": 0.81,
+					"scale_z": 0.81,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_e.tscn",
+					"position_x": 11.67,
+					"position_y": 0.0,
+					"position_z": -5.58,
+					"rotation_y": -217.3,
+					"scale_x": 0.86,
+					"scale_z": 0.86,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_wood_pile_a.tscn",
+					"position_x": 13.85,
+					"position_y": 0.0,
+					"position_z": -5.38,
+					"rotation_y": -89.08,
+					"scale_x": 0.67,
+					"scale_z": 0.67,
+					"object_type": 10,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_fireplace_h.tscn",
+					"position_x": 13.85,
+					"position_y": 0.0,
+					"position_z": -1.18,
+					"rotation_y": -179.3,
+					"scale_x": 0.83,
+					"scale_z": 0.83,
+					"object_type": 128,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_branch_b.tscn",
+					"position_x": 13.49,
+					"position_y": 0.0,
+					"position_z": -1.11,
+					"rotation_y": -94.2,
+					"scale_x": 0.91,
+					"scale_z": 0.91,
+					"object_type": 14,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_wood_pile_e.tscn",
+					"position_x": 13.3,
+					"position_y": 0.0,
+					"position_z": -1.56,
+					"rotation_y": -413.92,
+					"scale_x": 0.78,
+					"scale_z": 0.78,
+					"object_type": 10,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_sign_b.tscn",
+					"position_x": 13.95,
+					"position_y": 0.0,
+					"position_z": -4.12,
+					"rotation_y": -90.0,
+					"scale_x": 1.01,
+					"scale_z": 1.01,
+					"object_type": 141,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_cabinet_c.tscn",
+					"position_x": 13.93,
+					"position_y": 0.0,
+					"position_z": -4.2,
+					"rotation_y": -89.17,
+					"object_type": 132,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_o.tscn",
+					"position_x": 13.93,
+					"position_y": 0.0,
+					"position_z": -3.7,
+					"rotation_y": -90.04,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_n.tscn",
+					"position_x": 13.93,
+					"position_y": 0.0,
+					"position_z": -2.7,
+					"rotation_y": -90.83,
+					"scale_x": 1.01,
+					"scale_z": 1.01,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_c.tscn",
+					"position_x": 13.93,
+					"position_y": 0.0,
+					"position_z": -2.2,
+					"rotation_y": -89.51,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_a.tscn",
+					"position_x": 13.88,
+					"position_y": 0.0,
+					"position_z": -4.75,
+					"rotation_y": -254.91,
+					"scale_x": 0.8,
+					"scale_z": 0.8,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0,
+					"custom_layer": 115
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_goods_e.tscn",
+					"position_x": 13.88,
+					"position_y": 0.0,
+					"position_z": -1.08,
+					"rotation_y": -442.67,
+					"scale_x": 0.88,
+					"scale_z": 0.88,
+					"object_type": 9,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_anvil_b.tscn",
+					"position_x": 11.52,
+					"position_y": 0.0,
+					"position_z": -3.19,
+					"rotation_y": -205.56,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 136,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_metal_goods_k.tscn",
+					"position_x": 11.57,
+					"position_y": 0.0,
+					"position_z": -3.15,
+					"rotation_y": -308.62,
+					"scale_x": 0.93,
+					"scale_z": 0.93,
+					"object_type": 16,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_water_source_d.tscn",
+					"position_x": 11.08,
+					"position_y": 0.0,
+					"position_z": -2.81,
+					"rotation_y": -376.72,
+					"scale_x": 1.08,
+					"scale_z": 1.08,
+					"object_type": 138,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/woDecosRooms/wo_table2_a.tscn",
+					"position_x": 12.77,
+					"position_y": 0.0,
+					"position_z": -4.43,
+					"rotation_y": 15.57,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 134,
+					"assigned_path_area_idx": 0,
+					"snow_f": 0.0
+				}
+			],
+			"texture_type": 13,
+			"line_object_type": 115,
+			"window_scene_idx": 4
+		},
+		{
+			"filename": "res://Source/World/Plots/pap_market.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 0.0,
+			"path_type": 27,
+			"main_points": [
+				{
+					"x": 5.5,
+					"z": 5.4
+				},
+				{
+					"x": -5.5,
+					"z": 5.4
+				},
+				{
+					"x": -5.5,
+					"z": -1.0
+				},
+				{
+					"x": 5.5,
+					"z": -1.0
+				},
+				{
+					"x": 5.5,
+					"z": 5.4
+				}
+			],
+			"in_out_handles": [],
+			"points_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 5.5,
+					"position_y": 0.0,
+					"position_z": 5.4,
+					"object_type": 1,
+					"assigned_path_point_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -5.5,
+					"position_y": 0.0,
+					"position_z": 5.4,
+					"object_type": 1,
+					"assigned_path_point_idx": 1
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -5.5,
+					"position_y": 0.0,
+					"position_z": -1.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 2
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 5.5,
+					"position_y": 0.0,
+					"position_z": -1.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 3
+				}
+			],
+			"lines_objects": [
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_i.tscn",
+							"position_x": 2.95,
+							"position_y": 0.0,
+							"position_z": 5.4,
+							"rotation_y": 270.25,
+							"object_type": 4,
+							"assigned_path_line_idx": 0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_e.tscn",
+							"position_x": 0.0,
+							"position_y": 0.0,
+							"position_z": 5.4,
+							"rotation_y": 180.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_g.tscn",
+							"position_x": -2.95,
+							"position_y": 0.0,
+							"position_z": 5.4,
+							"rotation_y": 180.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 0
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_e.tscn",
+							"position_x": -5.5,
+							"position_y": 0.0,
+							"position_z": 0.48,
+							"rotation_y": 270.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 1
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_a.tscn",
+							"position_x": -2.02,
+							"position_y": 0.0,
+							"position_z": -1.0,
+							"rotation_y": 180.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 2
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_a.tscn",
+							"position_x": 0.0,
+							"position_y": 0.0,
+							"position_z": -1.0,
+							"rotation_y": 180.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 2
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_f.tscn",
+							"position_x": 2.95,
+							"position_y": 0.0,
+							"position_z": -1.0,
+							"rotation_y": 180.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 2
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_d.tscn",
+							"position_x": 5.5,
+							"position_y": 0.0,
+							"position_z": 2.2,
+							"rotation_y": 90.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 3
+						}
+					]
+				}
+			],
+			"lines_custom_objects": [],
+			"lines_leaned_points": [],
+			"lines_custom_scales": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"is_closed": true,
+			"click_and_placing_wo": {
+				"filename": "res://Source/World/WorldObjects/wo_placeholder_area.tscn",
+				"position_x": 0.0,
+				"position_y": 0.0,
+				"position_z": 2.2,
+				"object_type": 113,
+				"uid": 9,
+				"assigned_path_area_idx": 33,
+				"snap_to_grid_position_offset_x": 0.0,
+				"snap_to_grid_position_offset_y": 0.2
+			},
+			"area_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_h.tscn",
+					"position_x": 4.13,
+					"position_y": 0.0,
+					"position_z": 5.01,
+					"rotation_y": -358.96,
+					"scale_x": 1.09,
+					"scale_z": 1.09,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_b.tscn",
+					"position_x": 2.48,
+					"position_y": 0.0,
+					"position_z": 5.04,
+					"rotation_y": -355.34,
+					"scale_x": 1.18,
+					"scale_z": 1.18,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_g.tscn",
+					"position_x": 0.77,
+					"position_y": 0.0,
+					"position_z": 5.0,
+					"rotation_y": -364.97,
+					"scale_x": 1.09,
+					"scale_z": 1.09,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_d.tscn",
+					"position_x": -0.26,
+					"position_y": 0.0,
+					"position_z": 5.01,
+					"rotation_y": 4.9,
+					"scale_x": 1.12,
+					"scale_z": 1.12,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_i.tscn",
+					"position_x": -1.52,
+					"position_y": 0.0,
+					"position_z": 5.03,
+					"rotation_y": -359.29,
+					"scale_x": 0.91,
+					"scale_z": 0.91,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_m.tscn",
+					"position_x": -3.36,
+					"position_y": 0.0,
+					"position_z": 4.94,
+					"rotation_y": -360.99,
+					"scale_x": 0.88,
+					"scale_z": 0.88,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_j.tscn",
+					"position_x": -4.76,
+					"position_y": 0.0,
+					"position_z": 4.94,
+					"rotation_y": -361.98,
+					"scale_x": 0.88,
+					"scale_z": 0.88,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_l.tscn",
+					"position_x": -5.02,
+					"position_y": 0.0,
+					"position_z": 3.65,
+					"rotation_y": -91.1,
+					"scale_x": 1.06,
+					"scale_z": 1.06,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_c.tscn",
+					"position_x": -5.11,
+					"position_y": 0.0,
+					"position_z": 2.5,
+					"rotation_y": -94.45,
+					"scale_x": 1.04,
+					"scale_z": 1.04,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_e.tscn",
+					"position_x": -5.08,
+					"position_y": 0.0,
+					"position_z": 1.31,
+					"rotation_y": -86.64,
+					"scale_x": 1.04,
+					"scale_z": 1.04,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_k.tscn",
+					"position_x": -5.03,
+					"position_y": 0.0,
+					"position_z": 0.24,
+					"rotation_y": -89.65,
+					"scale_x": 1.2,
+					"scale_z": 1.2,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_b.tscn",
+					"position_x": -4.13,
+					"position_y": 0.0,
+					"position_z": -0.63,
+					"rotation_y": -176.39,
+					"scale_x": 0.9,
+					"scale_z": 0.9,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_a.tscn",
+					"position_x": -2.48,
+					"position_y": 0.0,
+					"position_z": -0.59,
+					"rotation_y": -178.19,
+					"scale_x": 0.9,
+					"scale_z": 0.9,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_d.tscn",
+					"position_x": -0.77,
+					"position_y": 0.0,
+					"position_z": -0.58,
+					"rotation_y": -175.75,
+					"scale_x": 0.88,
+					"scale_z": 0.88,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_l.tscn",
+					"position_x": 0.26,
+					"position_y": 0.0,
+					"position_z": -0.53,
+					"rotation_y": -180.44,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_e.tscn",
+					"position_x": 1.52,
+					"position_y": 0.0,
+					"position_z": -0.54,
+					"rotation_y": -177.91,
+					"scale_x": 1.17,
+					"scale_z": 1.17,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_h.tscn",
+					"position_x": 3.36,
+					"position_y": 0.0,
+					"position_z": -0.53,
+					"rotation_y": -179.13,
+					"scale_x": 1.07,
+					"scale_z": 1.07,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_a.tscn",
+					"position_x": 4.76,
+					"position_y": 0.0,
+					"position_z": -0.65,
+					"rotation_y": -184.92,
+					"scale_x": 1.19,
+					"scale_z": 1.19,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_b.tscn",
+					"position_x": 5.14,
+					"position_y": 0.0,
+					"position_z": 0.75,
+					"rotation_y": -270.82,
+					"scale_x": 1.13,
+					"scale_z": 1.13,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_e.tscn",
+					"position_x": 5.08,
+					"position_y": 0.0,
+					"position_z": 1.9,
+					"rotation_y": -270.12,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_l.tscn",
+					"position_x": 5.09,
+					"position_y": 0.0,
+					"position_z": 3.09,
+					"rotation_y": -270.58,
+					"scale_x": 0.99,
+					"scale_z": 0.99,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_j.tscn",
+					"position_x": 5.07,
+					"position_y": 0.0,
+					"position_z": 4.16,
+					"rotation_y": -273.69,
+					"scale_x": 0.93,
+					"scale_z": 0.93,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_well_b.tscn",
+					"position_x": -0.04,
+					"position_y": 0.0,
+					"position_z": 2.14,
+					"rotation_y": -155.96,
+					"scale_x": 0.95,
+					"scale_z": 0.95,
+					"object_type": 13,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_d.tscn",
+					"position_x": 1.79,
+					"position_y": 0.0,
+					"position_z": 3.45,
+					"rotation_y": -182.73,
+					"scale_x": 0.91,
+					"scale_z": 0.91,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_h.tscn",
+					"position_x": 0.41,
+					"position_y": 0.0,
+					"position_z": 3.53,
+					"rotation_y": -184.44,
+					"scale_x": 0.83,
+					"scale_z": 0.83,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_j.tscn",
+					"position_x": -0.41,
+					"position_y": 0.0,
+					"position_z": 3.52,
+					"rotation_y": -175.41,
+					"scale_x": 1.18,
+					"scale_z": 1.18,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_j.tscn",
+					"position_x": -1.79,
+					"position_y": 0.0,
+					"position_z": 3.54,
+					"rotation_y": -179.43,
+					"scale_x": 0.92,
+					"scale_z": 0.92,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_i.tscn",
+					"position_x": -2.8,
+					"position_y": 0.0,
+					"position_z": 3.49,
+					"rotation_y": -176.96,
+					"scale_x": 0.91,
+					"scale_z": 0.91,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_l.tscn",
+					"position_x": -2.53,
+					"position_y": 0.0,
+					"position_z": 2.97,
+					"rotation_y": 92.69,
+					"scale_x": 0.86,
+					"scale_z": 0.86,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_f.tscn",
+					"position_x": -2.58,
+					"position_y": 0.0,
+					"position_z": 2.04,
+					"rotation_y": 86.97,
+					"scale_x": 1.08,
+					"scale_z": 1.08,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_l.tscn",
+					"position_x": -2.52,
+					"position_y": 0.0,
+					"position_z": 1.16,
+					"rotation_y": 92.5,
+					"scale_x": 1.03,
+					"scale_z": 1.03,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_i.tscn",
+					"position_x": -2.53,
+					"position_y": 0.0,
+					"position_z": 0.97,
+					"rotation_y": 1.78,
+					"scale_x": 0.81,
+					"scale_z": 0.81,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_c.tscn",
+					"position_x": -1.32,
+					"position_y": 0.0,
+					"position_z": 0.93,
+					"rotation_y": 0.21,
+					"scale_x": 0.89,
+					"scale_z": 0.89,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_i.tscn",
+					"position_x": -0.14,
+					"position_y": 0.0,
+					"position_z": 0.93,
+					"rotation_y": -1.69,
+					"scale_x": 1.08,
+					"scale_z": 1.08,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_c.tscn",
+					"position_x": 0.81,
+					"position_y": 0.0,
+					"position_z": 0.93,
+					"rotation_y": 4.89,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_m.tscn",
+					"position_x": 2.2,
+					"position_y": 0.0,
+					"position_z": 0.95,
+					"rotation_y": 4.76,
+					"scale_x": 0.86,
+					"scale_z": 0.86,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_g.tscn",
+					"position_x": 2.55,
+					"position_y": 0.0,
+					"position_z": 1.73,
+					"rotation_y": -89.94,
+					"scale_x": 1.08,
+					"scale_z": 1.08,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_i.tscn",
+					"position_x": 2.56,
+					"position_y": 0.0,
+					"position_z": 2.67,
+					"rotation_y": -90.16,
+					"scale_x": 1.09,
+					"scale_z": 1.09,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woBuildings/wo_market_stall_b.tscn",
+					"position_x": 2.45,
+					"position_y": 0.0,
+					"position_z": 3.64,
+					"rotation_y": -89.43,
+					"scale_x": 1.18,
+					"scale_z": 1.18,
+					"object_type": 21,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_f.tscn",
+					"position_x": -2.23,
+					"position_y": 0.0,
+					"position_z": 4.52,
+					"rotation_y": -75.12,
+					"scale_x": 1.04,
+					"scale_z": 1.04,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_b.tscn",
+					"position_x": -3.29,
+					"position_y": 0.0,
+					"position_z": 4.14,
+					"rotation_y": -158.73,
+					"scale_x": 1.07,
+					"scale_z": 1.07,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_c.tscn",
+					"position_x": -1.71,
+					"position_y": 0.0,
+					"position_z": 5.37,
+					"rotation_y": -81.24,
+					"scale_x": 1.17,
+					"scale_z": 1.17,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_f.tscn",
+					"position_x": -4.52,
+					"position_y": 0.0,
+					"position_z": 3.64,
+					"rotation_y": -135.91,
+					"scale_x": 1.2,
+					"scale_z": 1.2,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_e.tscn",
+					"position_x": -2.33,
+					"position_y": 0.0,
+					"position_z": 3.63,
+					"rotation_y": -37.64,
+					"scale_x": 1.06,
+					"scale_z": 1.06,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_b.tscn",
+					"position_x": 0.93,
+					"position_y": 0.0,
+					"position_z": 4.95,
+					"rotation_y": -273.33,
+					"scale_x": 1.08,
+					"scale_z": 1.08,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_c.tscn",
+					"position_x": -0.6,
+					"position_y": 0.0,
+					"position_z": 2.81,
+					"rotation_y": -52.26,
+					"scale_x": 1.13,
+					"scale_z": 1.13,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_b.tscn",
+					"position_x": -4.34,
+					"position_y": 0.0,
+					"position_z": 1.39,
+					"rotation_y": -247.28,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_e.tscn",
+					"position_x": -4.99,
+					"position_y": 0.0,
+					"position_z": 0.74,
+					"rotation_y": -124.98,
+					"scale_x": 0.84,
+					"scale_z": 0.84,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_c.tscn",
+					"position_x": 2.44,
+					"position_y": 0.0,
+					"position_z": 5.32,
+					"rotation_y": -118.64,
+					"scale_x": 1.06,
+					"scale_z": 1.06,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_d.tscn",
+					"position_x": -2.67,
+					"position_y": 0.0,
+					"position_z": 0.94,
+					"rotation_y": -93.28,
+					"scale_x": 1.12,
+					"scale_z": 1.12,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_a.tscn",
+					"position_x": -5.14,
+					"position_y": 0.0,
+					"position_z": 1.55,
+					"rotation_y": -144.08,
+					"scale_x": 1.01,
+					"scale_z": 1.01,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_a.tscn",
+					"position_x": -1.04,
+					"position_y": 0.0,
+					"position_z": 0.09,
+					"rotation_y": -322.98,
+					"scale_x": 0.98,
+					"scale_z": 0.98,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_a.tscn",
+					"position_x": 2.84,
+					"position_y": 0.0,
+					"position_z": 2.4,
+					"rotation_y": -17.59,
+					"scale_x": 0.88,
+					"scale_z": 0.88,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_f.tscn",
+					"position_x": 0.04,
+					"position_y": 0.0,
+					"position_z": 0.6,
+					"rotation_y": -299.98,
+					"scale_x": 1.13,
+					"scale_z": 1.13,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_g.tscn",
+					"position_x": -1.95,
+					"position_y": 0.0,
+					"position_z": -0.56,
+					"rotation_y": -174.0,
+					"scale_x": 0.97,
+					"scale_z": 0.97,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_e.tscn",
+					"position_x": 4.92,
+					"position_y": 0.0,
+					"position_z": 2.09,
+					"rotation_y": -28.22,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_f.tscn",
+					"position_x": 4.33,
+					"position_y": 0.0,
+					"position_z": 3.23,
+					"rotation_y": -130.77,
+					"scale_x": 0.95,
+					"scale_z": 0.95,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_g.tscn",
+					"position_x": 4.29,
+					"position_y": 0.0,
+					"position_z": 0.08,
+					"rotation_y": -107.46,
+					"scale_x": 0.82,
+					"scale_z": 0.82,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_d.tscn",
+					"position_x": 2.58,
+					"position_y": 0.0,
+					"position_z": -0.46,
+					"rotation_y": -30.7,
+					"scale_x": 0.86,
+					"scale_z": 0.86,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				}
+			]
+		},
+		{
+			"filename": "res://Source/World/Paths/pa_stone_wall_1.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 0.0,
+			"path_type": 11,
+			"main_points": [
+				{
+					"x": -6.5,
+					"z": -11.0
+				},
+				{
+					"x": 18.0,
+					"z": -11.0
+				},
+				{
+					"x": 18.0,
+					"z": -1.0
+				}
+			],
+			"in_out_handles": [],
+			"points_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/woPathObjects/wo_wall_stone_tower_a.tscn",
+					"position_x": -6.5,
+					"position_y": 0.0,
+					"position_z": -11.0,
+					"object_type": 30,
+					"uid": 11,
+					"assigned_path_point_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woPathObjects/wo_wall_stone_tower_a.tscn",
+					"position_x": 18.0,
+					"position_y": 0.0,
+					"position_z": -11.0,
+					"rotation_y": -90.0,
+					"object_type": 30,
+					"uid": 12,
+					"assigned_path_point_idx": 1
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woPathObjects/wo_wall_stone_tower_a.tscn",
+					"position_x": 18.0,
+					"position_y": 0.0,
+					"position_z": -1.0,
+					"rotation_y": -90.0,
+					"object_type": 30,
+					"uid": 14,
+					"assigned_path_point_idx": 2
+				}
+			],
+			"lines_objects": [
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/wo_wall_stone_a.tscn",
+							"position_x": 5.75,
+							"position_y": 0.0,
+							"position_z": -11.0,
+							"scale_x": 24.55,
+							"object_type": 29,
+							"uid": 13,
+							"assigned_path_line_idx": 0,
+							"custom_data_g_size": 24.55
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/wo_wall_stone_a.tscn",
+							"position_x": 18.0,
+							"position_y": 0.0,
+							"position_z": -6.0,
+							"rotation_y": -90.0,
+							"scale_x": 10.05,
+							"object_type": 29,
+							"uid": 15,
+							"assigned_path_line_idx": 1,
+							"custom_data_g_size": 10.05
+						}
+					]
+				}
+			],
+			"lines_custom_objects": [],
+			"lines_leaned_points": [],
+			"lines_custom_scales": [
+				1.0,
+				1.0
+			],
+			"click_and_placing_wo": {
+				"filename": "res://Source/World/WorldObjects/wo_placeholder_area.tscn",
+				"position_x": 5.75,
+				"position_y": 0.0,
+				"position_z": -6.0,
+				"object_type": 113,
+				"uid": 10,
+				"assigned_path_area_idx": 33,
+				"snap_to_grid_position_offset_x": 0.25,
+				"snap_to_grid_position_offset_y": 0.0
+			}
+		},
+		{
+			"filename": "res://Source/World/Paths/pa_fence_1.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 0.0,
+			"path_type": 14,
+			"main_points": [
+				{
+					"x": 9.0,
+					"z": 6.0
+				},
+				{
+					"x": 15.5,
+					"z": 6.0
+				},
+				{
+					"x": 15.5,
+					"z": 11.0
+				},
+				{
+					"x": 9.0,
+					"z": 11.0
+				},
+				{
+					"x": 9.0,
+					"z": 6.0
+				}
+			],
+			"in_out_handles": [],
+			"points_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 9.0,
+					"position_y": 0.0,
+					"position_z": 6.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 15.5,
+					"position_y": 0.0,
+					"position_z": 6.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 1
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 15.5,
+					"position_y": 0.0,
+					"position_z": 11.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 2
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 9.0,
+					"position_y": 0.0,
+					"position_z": 11.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 3
+				}
+			],
+			"lines_objects": [
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/wo_fence_a.tscn",
+							"position_x": 12.25,
+							"position_y": 0.0,
+							"position_z": 6.0,
+							"scale_x": 6.55,
+							"object_type": 33,
+							"assigned_path_line_idx": 0,
+							"custom_data_g_size": 6.55
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/wo_fence_a.tscn",
+							"position_x": 15.5,
+							"position_y": 0.0,
+							"position_z": 8.5,
+							"rotation_y": -90.0,
+							"scale_x": 5.05,
+							"object_type": 33,
+							"assigned_path_line_idx": 1,
+							"custom_data_g_size": 5.05
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/wo_fence_a.tscn",
+							"position_x": 12.25,
+							"position_y": 0.0,
+							"position_z": 11.0,
+							"rotation_y": -180.0,
+							"scale_x": 6.55,
+							"object_type": 33,
+							"assigned_path_line_idx": 2,
+							"custom_data_g_size": 6.55
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/wo_fence_a.tscn",
+							"position_x": 9.0,
+							"position_y": 0.0,
+							"position_z": 8.5,
+							"rotation_y": 90.0,
+							"scale_x": 5.05,
+							"object_type": 33,
+							"assigned_path_line_idx": 3,
+							"custom_data_g_size": 5.05
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woPathObjects/wo_fence_pillar_a.tscn",
+							"position_x": 9.0,
+							"position_y": 0.0,
+							"position_z": 6.0,
+							"rotation_y": 180.0,
+							"object_type": 61,
+							"assigned_path_line_idx": 3,
+							"is_clickable": false
+						}
+					]
+				}
+			],
+			"lines_custom_objects": [],
+			"lines_leaned_points": [],
+			"lines_custom_scales": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"is_closed": true,
+			"click_and_placing_wo": {
+				"filename": "res://Source/World/WorldObjects/wo_placeholder_area.tscn",
+				"position_x": 12.25,
+				"position_y": 0.0,
+				"position_z": 8.5,
+				"object_type": 113,
+				"uid": 16,
+				"assigned_path_area_idx": 33,
+				"snap_to_grid_position_offset_x": 0.25,
+				"snap_to_grid_position_offset_y": 0.0
+			}
+		},
+		{
+			"filename": "res://Source/World/Plots/pap_field.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 0.0,
+			"path_type": 26,
+			"main_points": [
+				{
+					"x": 9.5,
+					"z": 6.5
+				},
+				{
+					"x": 15.0,
+					"z": 6.5
+				},
+				{
+					"x": 15.0,
+					"z": 10.5
+				},
+				{
+					"x": 9.5,
+					"z": 10.5
+				},
+				{
+					"x": 9.5,
+					"z": 6.5
+				}
+			],
+			"in_out_handles": [],
+			"points_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 9.5,
+					"position_y": 0.0,
+					"position_z": 6.5,
+					"object_type": 1,
+					"assigned_path_point_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 15.0,
+					"position_y": 0.0,
+					"position_z": 6.5,
+					"object_type": 1,
+					"assigned_path_point_idx": 1
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 15.0,
+					"position_y": 0.0,
+					"position_z": 10.5,
+					"object_type": 1,
+					"assigned_path_point_idx": 2
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": 9.5,
+					"position_y": 0.0,
+					"position_z": 10.5,
+					"object_type": 1,
+					"assigned_path_point_idx": 3
+				}
+			],
+			"lines_objects": [
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_c.tscn",
+							"position_x": 9.5,
+							"position_y": 0.0,
+							"position_z": 6.5,
+							"object_type": 4,
+							"assigned_path_line_idx": 0,
+							"is_clickable": false
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_b.tscn",
+							"position_x": 10.36,
+							"position_y": 0.0,
+							"position_z": 6.5,
+							"rotation_y": 180.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 0,
+							"is_clickable": false
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_a.tscn",
+							"position_x": 11.24,
+							"position_y": 0.0,
+							"position_z": 6.5,
+							"rotation_y": 180.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_f.tscn",
+							"position_x": 11.74,
+							"position_y": 0.0,
+							"position_z": 6.5,
+							"rotation_y": 360.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_h.tscn",
+							"position_x": 12.25,
+							"position_y": 0.0,
+							"position_z": 6.5,
+							"rotation_y": 180.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_b.tscn",
+							"position_x": 12.76,
+							"position_y": 0.0,
+							"position_z": 6.5,
+							"rotation_y": 180.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_i.tscn",
+							"position_x": 13.26,
+							"position_y": 0.0,
+							"position_z": 6.5,
+							"rotation_y": 32.87,
+							"object_type": 4,
+							"assigned_path_line_idx": 0
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_i.tscn",
+							"position_x": 14.14,
+							"position_y": 0.0,
+							"position_z": 6.5,
+							"rotation_y": 281.28,
+							"object_type": 4,
+							"assigned_path_line_idx": 0,
+							"is_clickable": false
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_d.tscn",
+							"position_x": 15.0,
+							"position_y": 0.0,
+							"position_z": 6.5,
+							"rotation_y": 180.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 0,
+							"is_clickable": false
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_h.tscn",
+							"position_x": 15.0,
+							"position_y": 0.0,
+							"position_z": 7.77,
+							"rotation_y": 90.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 1
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_c.tscn",
+							"position_x": 15.0,
+							"position_y": 0.0,
+							"position_z": 9.23,
+							"rotation_y": 90.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 1
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_b.tscn",
+							"position_x": 15.0,
+							"position_y": 0.0,
+							"position_z": 9.88,
+							"rotation_y": 270.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 1,
+							"is_clickable": false
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_f.tscn",
+							"position_x": 15.0,
+							"position_y": 0.0,
+							"position_z": 10.5,
+							"rotation_y": 90.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 1,
+							"is_clickable": false
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_a.tscn",
+							"position_x": 13.26,
+							"position_y": 0.0,
+							"position_z": 10.5,
+							"object_type": 4,
+							"assigned_path_line_idx": 2
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_j.tscn",
+							"position_x": 12.76,
+							"position_y": 0.0,
+							"position_z": 10.5,
+							"rotation_y": 89.46,
+							"object_type": 4,
+							"assigned_path_line_idx": 2
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_j.tscn",
+							"position_x": 12.25,
+							"position_y": 0.0,
+							"position_z": 10.5,
+							"rotation_y": 299.16,
+							"object_type": 4,
+							"assigned_path_line_idx": 2
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_c.tscn",
+							"position_x": 11.24,
+							"position_y": 0.0,
+							"position_z": 10.5,
+							"rotation_y": 180.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 2
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_e.tscn",
+							"position_x": 9.5,
+							"position_y": 0.0,
+							"position_z": 10.5,
+							"rotation_y": 180.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 2,
+							"is_clickable": false
+						}
+					]
+				},
+				{
+					"objects": [
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_b.tscn",
+							"position_x": 9.5,
+							"position_y": 0.0,
+							"position_z": 9.88,
+							"rotation_y": 450.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 3,
+							"is_clickable": false
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_a.tscn",
+							"position_x": 9.5,
+							"position_y": 0.0,
+							"position_z": 9.23,
+							"rotation_y": 450.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 3
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_a.tscn",
+							"position_x": 9.5,
+							"position_y": 0.0,
+							"position_z": 8.5,
+							"rotation_y": 270.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 3
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_e.tscn",
+							"position_x": 9.5,
+							"position_y": 0.0,
+							"position_z": 7.77,
+							"rotation_y": 450.0,
+							"object_type": 4,
+							"assigned_path_line_idx": 3
+						},
+						{
+							"filename": "res://Source/World/WorldObjects/woDecos/wo_bush_j.tscn",
+							"position_x": 9.5,
+							"position_y": 0.0,
+							"position_z": 7.13,
+							"rotation_y": 34.95,
+							"object_type": 4,
+							"assigned_path_line_idx": 3,
+							"is_clickable": false
+						}
+					]
+				}
+			],
+			"lines_custom_objects": [
+				{
+					"line_idx": 0,
+					"sites": [],
+					"site_0_objects": [],
+					"site_1_objects": []
+				}
+			],
+			"lines_leaned_points": [],
+			"lines_custom_scales": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"is_closed": true,
+			"click_and_placing_wo": {
+				"filename": "res://Source/World/WorldObjects/wo_placeholder_area.tscn",
+				"position_x": 12.25,
+				"position_y": 0.0,
+				"position_z": 8.5,
+				"object_type": 113,
+				"uid": 17,
+				"assigned_path_area_idx": 33,
+				"snap_to_grid_position_offset_x": 0.25,
+				"snap_to_grid_position_offset_y": 0.0
+			},
+			"line_object_type_idx": 3,
+			"custom_object_object_type_row": 52,
+			"layout_rotation": 71.0636339498633,
+			"custom_density": 0.718724715170352,
+			"area_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/woPathObjects/wo_salad_row_path_e.tscn",
+					"position_x": 12.25,
+					"position_y": 0.0,
+					"position_z": 8.5,
+					"rotation_y": 18.45,
+					"scale_x": 4.68,
+					"object_type": 52,
+					"assigned_path_area_idx": 0,
+					"custom_data_g_size": 4.679
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woPathObjects/wo_salad_row_path_e.tscn",
+					"position_x": 10.32,
+					"position_y": 0.0,
+					"position_z": 8.37,
+					"rotation_y": 19.53,
+					"scale_x": 0.38,
+					"object_type": 52,
+					"assigned_path_area_idx": 0,
+					"custom_data_g_size": 0.382
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woPathObjects/wo_salad_row_path_e.tscn",
+					"position_x": 12.45,
+					"position_y": 0.0,
+					"position_z": 7.64,
+					"rotation_y": 19.39,
+					"scale_x": 1.38,
+					"object_type": 52,
+					"assigned_path_area_idx": 0,
+					"custom_data_g_size": 1.382
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woPathObjects/wo_salad_row_path_e.tscn",
+					"position_x": 11.54,
+					"position_y": 0.0,
+					"position_z": 7.2,
+					"rotation_y": 19.13,
+					"scale_x": 3.38,
+					"object_type": 52,
+					"assigned_path_area_idx": 0,
+					"custom_data_g_size": 3.382
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woPathObjects/wo_salad_row_path_e.tscn",
+					"position_x": 12.25,
+					"position_y": 0.0,
+					"position_z": 9.26,
+					"rotation_y": 18.66,
+					"scale_x": 4.68,
+					"object_type": 52,
+					"assigned_path_area_idx": 0,
+					"custom_data_g_size": 4.679
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woPathObjects/wo_salad_row_path_e.tscn",
+					"position_x": 13.07,
+					"position_y": 0.0,
+					"position_z": 9.84,
+					"rotation_y": 18.89,
+					"scale_x": 3.0,
+					"object_type": 52,
+					"assigned_path_area_idx": 0,
+					"custom_data_g_size": 3.0
+				}
+			]
+		},
+		{
+			"filename": "res://Source/World/Plots/pap_forest.tscn",
+			"position_x": 0.0,
+			"position_y": 0.0,
+			"position_z": 0.0,
+			"path_type": 25,
+			"main_points": [
+				{
+					"x": -20.0,
+					"z": 7.5
+				},
+				{
+					"x": -14.5,
+					"z": 8.0
+				},
+				{
+					"x": -13.5,
+					"z": 12.5
+				},
+				{
+					"x": -20.0,
+					"z": 12.5
+				},
+				{
+					"x": -20.0,
+					"z": 7.5
+				}
+			],
+			"in_out_handles": [],
+			"points_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -20.0,
+					"position_y": 0.0,
+					"position_z": 7.5,
+					"object_type": 1,
+					"assigned_path_point_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -14.5,
+					"position_y": 0.0,
+					"position_z": 8.0,
+					"object_type": 1,
+					"assigned_path_point_idx": 1
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -13.5,
+					"position_y": 0.0,
+					"position_z": 12.5,
+					"object_type": 1,
+					"assigned_path_point_idx": 2
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/wo_placeholder.tscn",
+					"position_x": -20.0,
+					"position_y": 0.0,
+					"position_z": 12.5,
+					"object_type": 1,
+					"assigned_path_point_idx": 3
+				}
+			],
+			"lines_objects": [
+				{
+					"objects": []
+				},
+				{
+					"objects": []
+				},
+				{
+					"objects": []
+				},
+				{
+					"objects": []
+				}
+			],
+			"lines_custom_objects": [],
+			"lines_leaned_points": [],
+			"lines_custom_scales": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"is_closed": true,
+			"click_and_placing_wo": {
+				"filename": "res://Source/World/WorldObjects/wo_placeholder_area.tscn",
+				"position_x": -17.05,
+				"position_y": 0.0,
+				"position_z": 10.19,
+				"object_type": 113,
+				"uid": 18,
+				"assigned_path_area_idx": 33,
+				"snap_to_grid_position_offset_x": -0.05,
+				"snap_to_grid_position_offset_y": 0.192
+			},
+			"area_objects": [
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_a.tscn",
+					"position_x": -19.47,
+					"position_y": 0.14,
+					"position_z": 11.19,
+					"rotation_y": -100.7,
+					"scale_x": 1.19,
+					"scale_z": 1.19,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.14
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_cb.tscn",
+					"position_x": -18.03,
+					"position_y": 0.1,
+					"position_z": 12.14,
+					"rotation_y": -5.86,
+					"scale_x": 1.17,
+					"scale_z": 1.17,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.1
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_b.tscn",
+					"position_x": -18.23,
+					"position_y": 0.16,
+					"position_z": 10.85,
+					"rotation_y": -145.82,
+					"scale_x": 0.97,
+					"scale_z": 0.97,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.16
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_b.tscn",
+					"position_x": -19.21,
+					"position_y": 0.42,
+					"position_z": 9.04,
+					"rotation_y": -119.23,
+					"scale_x": 0.97,
+					"scale_z": 0.97,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.42
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_c.tscn",
+					"position_x": -16.47,
+					"position_y": 0.25,
+					"position_z": 11.46,
+					"rotation_y": -67.4,
+					"scale_x": 1.08,
+					"scale_z": 1.08,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.25
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_b.tscn",
+					"position_x": -19.07,
+					"position_y": 0.32,
+					"position_z": 10.18,
+					"rotation_y": -11.64,
+					"scale_x": 0.89,
+					"scale_z": 0.89,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.32
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_cb.tscn",
+					"position_x": -16.46,
+					"position_y": 0.13,
+					"position_z": 10.37,
+					"rotation_y": 57.4,
+					"scale_x": 1.16,
+					"scale_z": 1.16,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.13
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_a.tscn",
+					"position_x": -18.12,
+					"position_y": 0.26,
+					"position_z": 9.61,
+					"rotation_y": 79.03,
+					"scale_x": 1.05,
+					"scale_z": 1.05,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.26
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ac.tscn",
+					"position_x": -17.93,
+					"position_y": 0.58,
+					"position_z": 7.93,
+					"rotation_y": 65.09,
+					"scale_x": 0.95,
+					"scale_z": 0.95,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.58
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_b.tscn",
+					"position_x": -16.9,
+					"position_y": -0.12,
+					"position_z": 8.64,
+					"rotation_y": -103.69,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": -0.12
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ac.tscn",
+					"position_x": -16.04,
+					"position_y": 0.18,
+					"position_z": 8.24,
+					"rotation_y": 161.76,
+					"scale_x": 0.9,
+					"scale_z": 0.9,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.18
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ac.tscn",
+					"position_x": -15.01,
+					"position_y": 0.41,
+					"position_z": 12.48,
+					"rotation_y": 76.35,
+					"scale_x": 0.87,
+					"scale_z": 0.87,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.41
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_a.tscn",
+					"position_x": -19.01,
+					"position_y": 0.1,
+					"position_z": 8.14,
+					"rotation_y": 178.02,
+					"scale_x": 1.07,
+					"scale_z": 1.07,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.1
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ac.tscn",
+					"position_x": -15.86,
+					"position_y": -0.06,
+					"position_z": 9.19,
+					"rotation_y": 147.19,
+					"scale_x": 0.9,
+					"scale_z": 0.9,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": -0.06
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_c.tscn",
+					"position_x": -15.09,
+					"position_y": 0.31,
+					"position_z": 11.06,
+					"rotation_y": -115.14,
+					"scale_x": 0.81,
+					"scale_z": 0.81,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.31
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_c.tscn",
+					"position_x": -15.1,
+					"position_y": 0.15,
+					"position_z": 10.13,
+					"rotation_y": 63.39,
+					"scale_x": 0.84,
+					"scale_z": 0.84,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.15
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_c.tscn",
+					"position_x": -14.23,
+					"position_y": 0.26,
+					"position_z": 10.5,
+					"rotation_y": 82.08,
+					"scale_x": 0.92,
+					"scale_z": 0.92,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.26
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_b.tscn",
+					"position_x": -14.29,
+					"position_y": 0.69,
+					"position_z": 9.18,
+					"rotation_y": 23.19,
+					"scale_x": 1.15,
+					"scale_z": 1.15,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.69
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_a.tscn",
+					"position_x": -14.29,
+					"position_y": -0.14,
+					"position_z": 11.66,
+					"rotation_y": -77.62,
+					"scale_x": 0.87,
+					"scale_z": 0.87,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": -0.14
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ac.tscn",
+					"position_x": -15.96,
+					"position_y": -0.12,
+					"position_z": 12.48,
+					"rotation_y": 40.07,
+					"scale_x": 1.19,
+					"scale_z": 1.19,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": -0.12
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_a.tscn",
+					"position_x": -17.37,
+					"position_y": 0.31,
+					"position_z": 10.2,
+					"rotation_y": -87.99,
+					"scale_x": 1.02,
+					"scale_z": 1.02,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.31
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_cb.tscn",
+					"position_x": -16.88,
+					"position_y": 0.1,
+					"position_z": 12.48,
+					"rotation_y": 166.12,
+					"scale_x": 0.96,
+					"scale_z": 0.96,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.1
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_tree_ac.tscn",
+					"position_x": -17.42,
+					"position_y": 0.5,
+					"position_z": 11.23,
+					"rotation_y": 16.41,
+					"scale_x": 1.12,
+					"scale_z": 1.12,
+					"object_type": 3,
+					"assigned_path_area_idx": 0,
+					"height_changing_position_y": 0.5
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_a.tscn",
+					"position_x": -19.47,
+					"position_y": 0.0,
+					"position_z": 11.19,
+					"rotation_y": -351.67,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_a.tscn",
+					"position_x": -19.21,
+					"position_y": 0.0,
+					"position_z": 9.04,
+					"rotation_y": -221.82,
+					"scale_x": 1.07,
+					"scale_z": 1.07,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_a.tscn",
+					"position_x": -16.46,
+					"position_y": 0.0,
+					"position_z": 10.37,
+					"rotation_y": -319.34,
+					"scale_x": 1.12,
+					"scale_z": 1.12,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_a.tscn",
+					"position_x": -16.9,
+					"position_y": 0.0,
+					"position_z": 8.64,
+					"rotation_y": -228.38,
+					"scale_x": 0.84,
+					"scale_z": 0.84,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_a.tscn",
+					"position_x": -19.01,
+					"position_y": 0.0,
+					"position_z": 8.14,
+					"rotation_y": -65.51,
+					"scale_x": 0.8,
+					"scale_z": 0.8,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_a.tscn",
+					"position_x": -15.09,
+					"position_y": 0.0,
+					"position_z": 11.06,
+					"rotation_y": -236.14,
+					"scale_x": 1.01,
+					"scale_z": 1.01,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_a.tscn",
+					"position_x": -15.1,
+					"position_y": 0.0,
+					"position_z": 10.13,
+					"rotation_y": -183.76,
+					"scale_x": 0.99,
+					"scale_z": 0.99,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_a.tscn",
+					"position_x": -15.96,
+					"position_y": 0.0,
+					"position_z": 12.48,
+					"rotation_y": -10.04,
+					"scale_x": 0.91,
+					"scale_z": 0.91,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				},
+				{
+					"filename": "res://Source/World/WorldObjects/woDecos/wo_grass_a.tscn",
+					"position_x": -17.37,
+					"position_y": 0.0,
+					"position_z": 10.2,
+					"rotation_y": -38.63,
+					"scale_x": 1.07,
+					"scale_z": 1.07,
+					"object_type": 2,
+					"assigned_path_area_idx": 0
+				}
+			]
+		}
+	],
+	"environment": {
+		"light_color": "193e55ff",
+		"light_energy": 1.2,
+		"light_is_negative": false,
+		"ambient_color": "2a3a5cff",
+		"ambient_brightness": 0.8,
+		"ambient_contrast": 1.3,
+		"ambient_saturation": 0.8,
+		"black_level": 0.0,
+		"shadow_position": 230.0,
+		"shadow_length": 0.7,
+		"shadow_opactiy": 0.6,
+		"glow_light_alpha": 0.8,
+		"glow_light_color": "ffa031ff",
+		"water_color": "1a80c6ff",
+		"objects_no_smoke": false,
+		"smoke_color": "ffffffff",
+		"wind_direction": 135.0,
+		"wind_strength": 0.3,
+		"snow_strength": 0.0,
+		"snow_layer": 0.0,
+		"snow_is_unshaded": false,
+		"snow_color": "ffffffff",
+		"snow_ground_color": "ffffffff",
+		"rain_strength": 0.0,
+		"rain_color": "ffffffff",
+		"fog_color": "bfbfbfff",
+		"fog_density": 0.5,
+		"fog_brightness": 1.0,
+		"fog_threshold": 0.0,
+		"cloud_threshold": 0.0
+	},
+	"map_settings": {
+		"map_area_enabled": true,
+		"grid_enabled": false,
+		"snap_map_area_to_grid": false,
+		"snap_objects_to_grid": false,
+		"grid_position_x": 0.0,
+		"grid_position_y": 0.0,
+		"map_export_is_digital": true,
+		"paper_size": 4,
+		"paper_orientation": 0,
+		"paper_unit": 0,
+		"paper_width": "21",
+		"paper_height": "29.7",
+		"grid_tile_size": "2.0",
+		"fit_tile_size": true,
+		"digital_grid_tile_size": "70",
+		"digital_rows": "26",
+		"digital_columns": "40",
+		"horizontal_map_areas": 1.0,
+		"vertical_map_areas": 1.0,
+		"show_map_area_borders": true,
+		"unlimited_grid_enabled": false,
+		"grid_style": 0,
+		"grid_size_scale": 7.14285759199735,
+		"grid_height": 1.0,
+		"grid_rotation": 0.0,
+		"grid_color": "ff000080",
+		"grid_line_thickness": 0.2,
+		"grid_shadow_enabled": false,
+		"grid_is_unshaded": true
+	},
+	"deco_tool": {
+
+	},
+	"deco_images": [],
+	"deco_labels": [
+		{
+			"filename": "res://Source/Environment/du_deco_text_label.tscn",
+			"position_x": -2.0,
+			"position_y": 0.0,
+			"position_z": -10.0,
+			"rotation_y": 0.0,
+			"scale_x": 2.05,
+			"scale_z": 0.43,
+			"text": "El Ciervo Dorado",
+			"font_size": 22.0,
+			"assigned_deco_legend_idx": 0
+		},
+		{
+			"filename": "res://Source/Environment/du_deco_text_label.tscn",
+			"position_x": 11.5,
+			"position_y": 0.0,
+			"position_z": 0.1,
+			"rotation_y": 0.0,
+			"scale_x": 1.0,
+			"scale_z": 0.39,
+			"text": "Forja",
+			"font_size": 18.0,
+			"assigned_deco_legend_idx": 0
+		},
+		{
+			"filename": "res://Source/Environment/du_deco_text_label.tscn",
+			"position_x": -16.8,
+			"position_y": 0.0,
+			"position_z": 1.4,
+			"rotation_y": 0.0,
+			"scale_x": 1.45,
+			"scale_z": 0.39,
+			"text": "Puente Viejo",
+			"font_size": 18.0,
+			"assigned_deco_legend_idx": 0
+		}
+	],
+	"deco_legends": []
+}
