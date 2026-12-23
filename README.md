@@ -87,3 +87,7 @@ Están en [ejemplos](ejemplos). Pide a la IA que abra el `.mommap` con su ruta c
 - La app limita las salas a 30 unidades² y amuebla salas y parcelas al azar.
 - Las luces son manchas de color, como en la app: los muros no las recortan ni proyectan sombra con ellas.
 - Se apoya en el funcionamiento interno de la versión 0.1.0.45. Una actualización del juego puede obligar a ajustar `bridge.gd`.
+
+## Licencia
+
+[MIT](LICENSE) para el código de este repositorio. Canvas of Kings y sus gráficos pertenecen a su autor.
