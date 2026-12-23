@@ -66,6 +66,7 @@ También puedes no abrir nada: si no hay ventana, el MCP la abre solo. Para edit
 | `canvas_catalog` | Busca elementos, con miniaturas |
 | `canvas_new_map`, `canvas_open_map`, `canvas_save_map`, `canvas_list_maps` | Gestiona mapas `.mommap` |
 | `canvas_add` | Añade objetos, luces, humo, trazados, áreas, salas, etiquetas, imágenes, tintes (`tint`) y color de suelo (`paint`) |
+| `canvas_city` | Construye un pueblo o ciudad con una sola orden: calles, plazas, casas alineadas, tejados de color, árboles y objetos |
 | `canvas_scatter` | Esparce vegetación, rocas, etc. en una zona |
 | `canvas_environment` | Luz global, sombras, lluvia, nieve, niebla |
 | `canvas_grid` | Tamaño del mapa y rejilla |

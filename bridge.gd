@@ -58,6 +58,7 @@ func _on_opened(state: bool, objs: Array, paths: Array) -> void:
 
 func _process(delta: float) -> bool:
 	if not ready_ok: return false
+	_steady_fps()
 	beat += delta
 	if beat > 2.0:
 		beat = 0.0
@@ -73,6 +74,16 @@ func _process(delta: float) -> bool:
 	if typeof(req) != TYPE_DICTIONARY: return false
 	_run(req)
 	return false
+
+## La app o Windows pueden frenar una ventana tapada o sin foco a ~1 fps, y cada operación espera fotogramas.
+## Solo afecta a esta ventana y no se guarda en los ajustes.
+func _steady_fps() -> void:
+	var vs := DisplayServer.window_get_vsync_mode()
+	if Engine.max_fps == 60 and vs == DisplayServer.VSYNC_DISABLED and not OS.low_processor_usage_mode: return
+	print("[bridge] ritmo: max_fps=%d vsync=%d bajo_consumo=%s foco=%s" % [Engine.max_fps, vs, OS.low_processor_usage_mode, DisplayServer.window_is_focused()])
+	Engine.max_fps = 60
+	OS.low_processor_usage_mode = false
+	DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_DISABLED)
 
 func _run(req: Dictionary) -> void:
 	busy = true

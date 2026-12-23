@@ -9,7 +9,7 @@ import path from 'node:path';
 import { spawnSync, execFileSync } from 'node:child_process';
 
 const HERE = import.meta.dirname, DEST = path.join(os.homedir(), '.canvas-of-kings-mcp'), NAME = 'Canvas of Kings (IA)', APPID = '2498570';
-const FILES = ['server.mjs', 'bridge.gd', 'GUIA.md', 'README.md', 'package.json', 'instalar.mjs', 'Instalar.cmd'];
+const FILES = ['server.mjs', 'ciudad.mjs', 'bridge.gd', 'GUIA.md', 'README.md', 'package.json', 'instalar.mjs', 'Instalar.cmd'];
 const has = f => process.argv.includes(f), same = (a, b) => path.resolve(a).toLowerCase() === path.resolve(b).toLowerCase();
 
 export function steamPath() {

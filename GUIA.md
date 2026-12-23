@@ -24,7 +24,8 @@ Si falta un dato, usa el valor por defecto y dilo. No preguntes por cada campo.
 1. Rellena la ficha. Si hay imagen, mide en píxeles la costa, las calles, la plaza y los edificios grandes.
 2. Convierte: `x = (px - ancho/2) / escala`, `y = (py - alto/2) / escala`. Elige la escala para que una casa normal mida de 1,2 a 2 unidades.
 3. `canvas_new_map` con rejilla y ambiente.
-4. Añade por capas, en este orden y en llamadas separadas:
+4. **Si hay pueblo o ciudad, usa `canvas_city`** (sección 4): hace de una vez el terreno, el color del suelo, las casas, los árboles y los tintes. Pon antes el agua y después muelles, murallas, fuentes y barcos.
+   Para lo demás, añade por capas, en este orden y en llamadas separadas:
    1. agua (`ocean`, `lake`, `river_*`)
    2. tierra y pavimento (`plateau`)
    3. color del suelo (`paint`)
@@ -58,12 +59,19 @@ La cumbrera de los tejados va a lo ancho, en el eje x.
 
 ## 4. Técnicas
 
+- **Ciudades con `canvas_city`.** Da el contorno (`area`), las calles, las plazas y, si hace falta, `avoid` y `landmarks`. No escribas casas una a una.
+  - Calles: 1,5 a 2 las principales, 0,7 a 1,1 las secundarias. Traza primero las que unen plazas, puertas y muelles. Una manzana cómoda mide de 4 a 7 unidades entre calles.
+  - `density`: 0,3 aldea, 0,5 pueblo, 1 casco antiguo. `tiled_share`: 0,1 aldea, 0,3 ciudad.
+  - Aldea: `ground: grass`, `block_color: #3c5a24`, `street_color: #c9a56a`. Orilla: `edge: blocky_stones`.
+  - No ve lo que ya hay en el mapa: mete ríos, jardines y edificios previos en `avoid`.
+  - ¿No convence? Borra con los rangos de ids que devuelve y repite con otra `seed`.
+
 - **Tejados de color.** La app dibuja en sepia y no tiñe objetos. Pon un `tint` `tiles` con la misma posición, giro y tamaño que la casa, `intensity` 0,65-0,7. Alterna 3 o 4 tonos cercanos.
 - **Madera vieja:** `tint` `planks`, 0,55-0,6. **Follaje:** `tint` `soft`, 1,1 veces el árbol. **Barcos:** `tint` `boat`.
 - **Suelo:** un `paint` con el fondo oscuro y las calles claras encima. Las manzanas oscuras son lo que da profundidad. En mapas grandes, divídelo en zonas de unas 15 unidades con las mismas formas.
 - **Tinte pegado al suelo** (muelles): `elevation` 0,5, para que no cubra las casas vecinas.
 - **Orilla:** `plateau` encima de `ocean`, con `edge` `blocky_stones`. El borde del océano es difuso: mételo bajo la tierra.
-- **Densidad:** coloca primero lo grande y rellena los huecos con casas cada vez menores. Descarta las que pisen calles, agua, árboles u otras casas. Oriéntalas hacia la plaza o la calle con ±9° de variación.
+- **Densidad a mano** (solo si `canvas_city` no sirve): coloca primero lo grande y rellena los huecos con casas cada vez menores. Descarta las que pisen calles, agua, árboles u otras casas. Oriéntalas hacia la plaza o la calle con ±9° de variación.
 - **Vida:** cajas, leña, carros y arbustos en los huecos. Es lo que más usan los mapas del Workshop: hierba, piedras y vegetación superan a los edificios.
 - **Rellenos rápidos** si no hay referencia exacta: `district_merchants`, `district_craftsmen`, `district_farmers`, `forest`, `field`, `market`.
 

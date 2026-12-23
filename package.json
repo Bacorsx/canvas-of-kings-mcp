@@ -1,6 +1,6 @@
 {
   "name": "canvas-of-kings-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Servidor MCP para crear mapas 2D en Canvas of Kings usando la propia app",
   "license": "MIT",
   "type": "module",

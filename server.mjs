@@ -7,6 +7,7 @@ import zlib from 'node:zlib';
 import readline from 'node:readline';
 import { spawn } from 'node:child_process';
 import { findExe, steamPath } from './instalar.mjs';
+import { layout, inside, segDist, rng } from './ciudad.mjs';
 
 const HERE = import.meta.dirname;
 const EXE = findExe(steamPath());
@@ -158,7 +159,6 @@ function tintFile(pattern, color) {
 }
 
 const hex = c => { const m = /^#?([0-9a-f]{6})$/i.exec(c); if (!m) throw new Error(`Color no válido: ${c}`); return [0, 2, 4].map(i => parseInt(m[1].slice(i, i + 2), 16)); };
-const segDist = (x, y, [ax, ay], [bx, by]) => { const dx = bx - ax, dy = by - ay, t = Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy || 1))); return Math.hypot(x - ax - t * dx, y - ay - t * dy); };
 function paintFile(it) { // capa de color única: la última forma manda, sin sumar opacidades
   const w = num(it.width, 'width'), h = num(it.height, 'height'), x0 = num(it.x, 'x') - w / 2, y0 = num(it.y, 'y') - h / 2;
   if (!Array.isArray(it.shapes) || !it.shapes.length) throw new Error('paint necesita "shapes"');
@@ -171,11 +171,28 @@ function paintFile(it) { // capa de color única: la última forma manda, sin su
   }
   const near = sh.filter(s => s.b[0] < x0 + w && s.b[1] > x0 && s.b[2] < y0 + h && s.b[3] > y0);
   const k = 760 / Math.max(w, h), W = Math.max(1, Math.round(w * k)), H = Math.max(1, Math.round(h * k));
-  const at = (x, y) => { for (let i = near.length - 1; i >= 0; i--) { const s = near[i], b = s.b; if (x >= b[0] && x <= b[1] && y >= b[2] && y <= b[3] && hit(s, x, y)) return [...s.c, s.a]; } return null; };
-  const e = 0.5 / k, data = png(W, (u, v) => { // 4 muestras por píxel: bordes suaves
-    const x = x0 + u * w, y = y0 + v * h, q = [at(x, y), at(x + e, y), at(x, y + e), at(x + e, y + e)].filter(Boolean);
-    if (!q.length) return [0, 0, 0, 0];
-    const m = i => q.reduce((t, c) => t + c[i], 0) / q.length; return [m(0), m(1), m(2), m(3) * q.length / 4]; }, H);
+  const clip = it.clip, holes = it.holes || [];
+  const at = (x, y) => { // índice de la forma visible en ese punto, o -1
+    for (let i = near.length - 1; i >= 0; i--) { const s = near[i], b = s.b; if (x >= b[0] && x <= b[1] && y >= b[2] && y <= b[3] && hit(s, x, y)) return clip && !inside(x, y, clip) || holes.some(p => inside(x, y, p)) ? -1 : i; }
+    return -1; };
+  const ids = new Int16Array(W * H), cx = i => x0 + (i + 0.5) / k, cy = j => y0 + (j + 0.5) / k, q = 0.25 / k;
+  const outline = [...near.map(s => s.r ? { r: s.r, x: s.x, y: s.y } : { e: s.p.map((p, i) => s.w ? i && [s.p[i - 1], p] : [s.p.at(i - 1), p]).filter(Boolean), w: (s.w || 0) / 2 }), ...[clip, ...holes].filter(Boolean).map(p => ({ e: p.map((v, i) => [p.at(i - 1), v]), w: 0 }))];
+  const B = 8, reach = B * 0.75 / k; // un bloque lejos de todo contorno es de un solo color
+  for (let j = 0; j < H; j += B) for (let i = 0; i < W; i += B) {
+    const x = x0 + (i + B / 2) / k, y = y0 + (j + B / 2) / k;
+    const edge = outline.some(o => o.r ? Math.abs(Math.hypot(x - o.x, y - o.y) - o.r) < reach : o.e.some(([a, b]) => Math.abs(segDist(x, y, a, b) - o.w) < reach)), v = edge ? 0 : at(x, y);
+    for (let m = j; m < Math.min(H, j + B); m++) for (let n = i; n < Math.min(W, i + B); n++) ids[m * W + n] = edge ? at(cx(n), cy(m)) : v;
+  }
+  // Piezas contiguas: se funden en una franja. Con alfa 1-(1-a)^peso y pesos que suman 1, el resultado es idéntico al de una sola capa.
+  const F = it.feather, ramp = (d, on) => on ? Math.max(0, Math.min(1, d / F.size)) : 1;
+  const blend = F ? (i, j) => ramp(cx(i) - x0, F.left) * ramp(x0 + w - cx(i), F.right) * ramp(cy(j) - y0, F.top) * ramp(y0 + h - cy(j), F.bottom) : null;
+  const pixel = (u, v) => { // solo los píxeles de borde se suavizan, con 4 muestras
+    const i = Math.round(u * W), j = Math.round(v * H), n = j * W + i, id = ids[n];
+    if (i && j && i < W - 1 && j < H - 1 && ids[n - 1] === id && ids[n + 1] === id && ids[n - W] === id && ids[n + W] === id) return id < 0 ? [0, 0, 0, 0] : [...near[id].c, near[id].a];
+    const x = cx(i), y = cy(j), m = [at(x - q, y - q), at(x + q, y - q), at(x - q, y + q), at(x + q, y + q)].filter(d => d >= 0).map(d => near[d]);
+    if (!m.length) return [0, 0, 0, 0];
+    const avg = f => m.reduce((t, s) => t + f(s), 0) / m.length; return [avg(s => s.c[0]), avg(s => s.c[1]), avg(s => s.c[2]), avg(s => s.a) * m.length / 4]; };
+  const data = png(W, !blend ? pixel : (u, v) => { const p = pixel(u, v), t = blend(Math.round(u * W), Math.round(v * H)); if (t < 1) p[3] = 255 * (1 - (1 - p[3] / 255) ** t); return p; }, H);
   const file = path.join(MAPS, 'texturas', `pintura-${crc(data).toString(16)}.png`);
   fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, data); return file;
 }
@@ -227,6 +244,15 @@ async function addOps(ops, describe) {
   return { ids: out.map(r => r.id || null), bad };
 }
 
+// ids consecutivos como rangos: ["e1-e200","e205"]
+function ranges(ids) {
+  const out = [];
+  for (const n of ids.filter(Boolean).map(i => +i.slice(1)).sort((a, b) => a - b)) { const l = out.at(-1); l && n === l[1] + 1 ? l[1] = n : out.push([n, n]); }
+  return out.map(([a, b]) => a === b ? `e${a}` : `e${a}-e${b}`);
+}
+const expand = ids => ids.flatMap(i => { const m = /^e(\d+)-e(\d+)$/.exec(i); if (!m) return [i];
+  if (+m[2] < +m[1] || m[2] - m[1] > 20000) throw new Error(`Rango no válido: ${i}`); return Array.from({ length: m[2] - m[1] + 1 }, (_, k) => `e${+m[1] + k}`); });
+
 // ---------- archivos ----------
 function mapPath(name) {
   let p = path.isAbsolute(name) ? path.normalize(name) : path.resolve(MAPS, name);
@@ -246,9 +272,6 @@ function relink(p) {
   if (fixed) fs.writeFileSync(p, JSON.stringify(d));
   return { ...(fixed && { imagenes_reenlazadas: fixed }), ...(missing.size && { imagenes_no_encontradas: [...missing] }) };
 }
-const inside = (x, y, poly) => { let r = false; for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
-  const [xi, yi] = poly[i], [xj, yj] = poly[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) r = !r; } return r; };
-const rng = s => () => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 
 // ---------- herramientas ----------
 const text = t => ({ content: [{ type: 'text', text: typeof t === 'string' ? t : JSON.stringify(t) }] });
@@ -373,6 +396,57 @@ Comunes: layer (capa), tag, elevation. Orden recomendado: terreno, agua, caminos
       return text(`Esparcidos ${ids.filter(Boolean).length} de ${want} pedidos. ids: ${JSON.stringify(ids.filter(Boolean))}` + (bad.length ? `\n${bad.join('\n')}` : ''));
     },
   },
+  canvas_city: {
+    description: `Construye una ciudad, pueblo o barrio entero con una sola orden: pinta calles y manzanas, alinea casas a las calles y plazas, rellena huecos y añade tejados de color, árboles y objetos. No pisa calles, plazas ni "avoid". Úsala en vez de escribir casas una a una. No crea agua, murallas ni monumentos: ponlos con canvas_add (agua antes; murallas, fuentes y barcos después). No detecta lo que ya hay en el mapa: indícalo en "avoid". Devuelve rangos de ids que canvas_remove acepta, para borrar y repetir con otra semilla.`,
+    props: { area: { ...PTS, description: 'Contorno del terreno edificable [[x,y],...]' },
+      streets: { type: 'array', description: 'Calles. Principales 1.5-2 de ancho, callejones 0.5-0.8', items: { type: 'object', properties: { points: PTS, width: N('Ancho en unidades (1)') }, required: ['points'] } },
+      plazas: { type: 'array', description: 'Plazas circulares, sin edificar', items: { type: 'object', properties: { x: N('x'), y: N('y'), radius: N('Radio') }, required: ['x', 'y', 'radius'] } },
+      avoid: { type: 'array', items: PTS, description: 'Polígonos que quedan sin edificar ni pintar (agua, jardines, muelles)' },
+      landmarks: { type: 'array', description: 'Edificios grandes en un sitio exacto; se colocan primero', items: { type: 'object', properties: { x: N('x'), y: N('y'), width: N('Largo de la cumbrera'), height: N('Fondo'), rotation: N('Grados'), tiled: B('Teja (true) o madera (false)') }, required: ['x', 'y', 'width', 'height'] } },
+      density: N('0.1 aldea dispersa, 0.5 pueblo, 1 casco antiguo apretado (0.9)'), house_scale: N('Tamaño de las casas (1)'), tiled_share: N('Parte de tejados de teja, 0-1 (0.3)'), max_houses: N('Tope de casas (600, máx. 1500)'),
+      roof_colors: { type: 'array', items: { type: 'string' }, description: 'Tonos de teja #rrggbb' }, wood_colors: { type: 'array', items: { type: 'string' }, description: 'Tonos de tejado de madera' }, tree_colors: { type: 'array', items: { type: 'string' }, description: 'Tonos de follaje' },
+      tint: B('Colorear tejados y árboles (true); false deja el sepia de la app'), trees: N('Número de árboles (según superficie)'), props: N('Número de objetos sueltos (según superficie)'),
+      ground: S('Suelo de la app para el terreno (paving_stones); none = usar el que ya haya'), edge: S('Borde del terreno (none; blocky_stones para orillas)'), paint: B('Pintar calles y manzanas (true)'), street_color: S('#ffeec4'), block_color: S('#141a22'), seed: N('Semilla (1): misma semilla, misma ciudad'), layer: S('Capa') }, required: ['area'],
+    run: async a => {
+      const area = points(a.area); if (area.length < 3) throw new Error('"area" necesita 3 o más puntos');
+      const lim = (v, d, lo, hi, n) => { const x = v === undefined ? d : num(v, n); if (x < lo || x > hi) throw new Error(`"${n}" debe estar entre ${lo} y ${hi}`); return x; };
+      const list = k => { if (a[k] !== undefined && !Array.isArray(a[k])) throw new Error(`"${k}" debe ser una lista`); return a[k] || []; };
+      const streets = list('streets').map(s => ({ points: points(s.points), width: lim(s.width, 1, 0.1, 20, 'width') }));
+      const plazas = list('plazas').map(p => ({ x: num(p.x, 'x'), y: num(p.y, 'y'), radius: lim(p.radius, undefined, 0.1, 200, 'radius') }));
+      const avoid = list('avoid').map(points); if (avoid.some(p => p.length < 3)) throw new Error('Cada polígono de "avoid" necesita 3 o más puntos');
+      const landmarks = list('landmarks').map(l => ({ ...l, x: num(l.x, 'x'), y: num(l.y, 'y'), width: lim(l.width, undefined, 0.3, 30, 'width'), height: lim(l.height, undefined, 0.3, 30, 'height') }));
+      const colors = (k, d) => { const l = list(k).length ? a[k] : d; l.forEach(hex); return l; };
+      const roof = colors('roof_colors', ['#b8321c', '#a62a18', '#c43c20', '#962414']), wood = colors('wood_colors', ['#94662f', '#7d5628', '#8a7a62', '#6b5236']), leaf = colors('tree_colors', ['#3c7d22', '#2f6a1e', '#4f9130', '#285c20']);
+      const seed = a.seed ?? 1, r = rng(seed + 99), any = l => l[r() * l.length | 0], c = await getCatalog();
+      const L = layout({ area, streets, plazas, avoid, landmarks, density: lim(a.density, 0.9, 0.1, 1, 'density'), houseScale: lim(a.house_scale, 1, 0.3, 4, 'house_scale'), tiledShare: lim(a.tiled_share, 0.3, 0, 1, 'tiled_share'),
+        maxHouses: lim(a.max_houses, 600, 1, 1500, 'max_houses'), trees: a.trees === undefined ? undefined : lim(a.trees, 0, 0, 400, 'trees'), props: a.props === undefined ? undefined : lim(a.props, 0, 0, 600, 'props'), seed });
+      const layer = a.layer, ground = [], items = [], tints = [], [x0, x1, y0, y1] = L.box;
+      if (a.ground !== 'none') ground.push({ kind: 'area', type: 'plateau', points: area, floor: a.ground || 'paving_stones', edge: a.edge || 'none', layer });
+      if (a.paint !== false) {
+        const street = a.street_color || '#ffeec4', shapes = [{ points: area, color: a.block_color || '#141a22', intensity: 0.6 }, ...streets.map(s => ({ ...s, color: street, intensity: 0.62 })), ...plazas.map(p => ({ ...p, color: street, intensity: 0.66 }))];
+        const nx = Math.min(5, Math.ceil((x1 - x0) / 15)), ny = Math.min(5, Math.ceil((y1 - y0) / 15)), w = (x1 - x0) / nx, h = (y1 - y0) / ny;
+        for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) {
+          const f = { size: 0.5, left: i > 0, right: i < nx - 1, top: j > 0, bottom: j < ny - 1 }, e = f.size / 2, l = x0 + i * w - (f.left && e), t = y0 + j * h - (f.top && e), rt = x0 + (i + 1) * w + (f.right && e), bt = y0 + (j + 1) * h + (f.bottom && e);
+          ground.push({ kind: 'paint', x: (l + rt) / 2, y: (t + bt) / 2, width: rt - l, height: bt - t, shapes, clip: area, holes: avoid, feather: f, layer });
+        }
+      }
+      for (const h of L.houses) { items.push({ kind: 'object', asset: h.asset, x: h.x, y: h.y, rotation: h.rotation, scale: h.scale, layer });
+        tints.push({ kind: 'tint', pattern: h.tiled ? 'tiles' : 'planks', color: any(h.tiled ? roof : wood), x: h.x, y: h.y, width: h.w, height: h.h, rotation: h.rotation, intensity: h.tiled ? 0.68 : 0.58, layer }); }
+      for (const t of L.trees) { items.push({ kind: 'object', asset: t.asset, x: t.x, y: t.y, rotation: t.rotation, scale: t.scale, layer });
+        tints.push({ kind: 'tint', pattern: 'soft', color: any(leaf), x: t.x, y: t.y, width: t.d * 1.1, height: t.d * 1.1, intensity: 0.7, layer }); }
+      for (const p of L.props) items.push({ kind: 'object', layer, ...p });
+      const all = [...ground, ...items, ...(a.tint === false ? [] : tints)], ops = all.map(i => toOps(c, i)); // valida todo antes de añadir nada
+      const { ids, bad } = await addOps(ops, i => all[i].asset || all[i].type || all[i].kind);
+      const g = ground.length, n = items.length, notes = [];
+      if (L.moved.length) notes.push(`Edificios de "landmarks" desplazados al hueco libre más cercano: ${L.moved.map(m => `#${m.i} a (${m.x.toFixed(1)}, ${m.y.toFixed(1)})`).join(', ')}`);
+      if (L.rejected.length) notes.push(`Edificios de "landmarks" que no caben o pisan algo (índices): ${L.rejected.join(', ')}`);
+      if (L.limited) notes.push('Se alcanzó max_houses: puede quedar zona sin edificar.');
+      if (!L.houses.length) notes.push('No cupo ninguna casa: revisa area, streets y avoid.');
+      if (bad.length) notes.push(`Rechazados por la app (${bad.length}):\n${bad.slice(0, 10).join('\n')}`);
+      return text(JSON.stringify({ casas: L.houses.length, arboles: L.trees.length, objetos: L.props.length, ocupacion: `${Math.round(L.coverage * 100)}%`, semilla: seed,
+        ids: { suelo: ranges(ids.slice(0, g)), elementos: ranges(ids.slice(g, g + n)), tintes: ranges(ids.slice(g + n)) } }) + (notes.length ? '\n' + notes.join('\n') : ''));
+    },
+  },
   canvas_environment: {
     description: 'Cambia la iluminación global y el clima: sol, luz ambiental, sombras, brillo de luces, lluvia, nieve, niebla y nubes.',
     props: { template: TEMPLATE, values: ENV_VALUES }, run: async a => text((await call('environment', a)).environment),
@@ -380,7 +454,7 @@ Comunes: layer (capa), tag, elevation. Orden recomendado: terreno, agua, caminos
   canvas_grid: { description: 'Cambia el área del mapa y la rejilla. Envía todos los valores que quieras conservar.', props: GRID.properties,
     run: async a => text((await call('grid', { columns: 30, rows: 20, tile_units: 1, show_lines: false, ...a })).area) },
   canvas_list_elements: { description: 'Lista los elementos del mapa con id y posición.', props: { kind: { type: 'string', enum: ['object', 'path', 'label', 'image'] } }, run: async a => text((await call('list', a)).elements) },
-  canvas_remove: { description: 'Elimina elementos por id. No se puede deshacer.', props: { ids: { type: 'array', items: { type: 'string' } } }, required: ['ids'], run: async a => text(await call('remove', { ids: a.ids })) },
+  canvas_remove: { description: 'Elimina elementos por id o por rango ("e10-e250"). No se puede deshacer.', props: { ids: { type: 'array', items: { type: 'string' } } }, required: ['ids'], run: async a => { const r = await call('remove', { ids: expand(a.ids) }); return text({ ...r, removed: ranges(r.removed) }); } },
   canvas_render: {
     description: 'Renderiza el mapa con el motor de la app y devuelve la imagen. Úsalo tras cada tanda de cambios para comprobar el resultado. Sin región, muestra el área completa.',
     props: { x: N('Centro x'), y: N('Centro y'), width: N('Ancho en unidades'), height: N('Alto en unidades'), pixels: N('Lado mayor en píxeles (1280, máx. 8192)'), save_as: S('Guarda además un PNG con este nombre en la carpeta de mapas') },
@@ -412,8 +486,8 @@ async function handle(m) {
   const ok = result => send({ jsonrpc: '2.0', id: m.id, result });
   switch (m.method) {
     case 'initialize': return ok({ protocolVersion: VERSIONS.includes(m.params?.protocolVersion) ? m.params.protocolVersion : VERSIONS[0], capabilities: { tools: {} },
-      serverInfo: { name: 'canvas-of-kings', version: '1.0.0' },
-      instructions: 'Crea mapas 2D en Canvas of Kings. Lee canvas_guide primero y cambia solo su ficha según el encargo. Flujo: canvas_new_map → canvas_catalog (con images para elegir variantes) → canvas_add / canvas_scatter → canvas_render para revisar → canvas_save_map. La primera llamada abre la app y tarda ~35 s.' });
+      serverInfo: { name: 'canvas-of-kings', version: '1.1.0' },
+      instructions: 'Crea mapas 2D en Canvas of Kings. Lee canvas_guide primero y cambia solo su ficha según el encargo. Flujo: canvas_new_map → canvas_catalog (con images para elegir variantes) → canvas_city para pueblos y ciudades → canvas_add / canvas_scatter → canvas_render para revisar → canvas_save_map. La primera llamada abre la app y tarda ~35 s.' });
     case 'ping': return ok({});
     case 'tools/list': return ok({ tools: Object.entries(TOOLS).map(([name, t]) => ({ name, description: t.description, inputSchema: { type: 'object', properties: t.props, ...(t.required ? { required: t.required } : {}) } })) });
     case 'tools/call': {
